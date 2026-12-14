@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FullSnap Pro | Full-page screenshots and screen recording for Chrome</title>
+  <meta name="description" content="Capture a whole page, mark up a screenshot or record a walkthrough in Chrome. Save images, PDFs and videos on your device.">
+  <meta property="og:title" content="FullSnap Pro | Full-page screenshots and screen recording for Chrome">
+  <meta property="og:description" content="Capture a whole page, mark up a screenshot or record a walkthrough in Chrome. Save images, PDFs and videos on your device.">
+  <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
+  <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
+  <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
+  <link rel="icon" href="icon.png">
+  <link rel="stylesheet" href="site.css">
+  <script src="tour.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="bar">
+    <a class="brand" href="./"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="demo" href="assets/tour.mp4"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.9l15 9a1 1 0 0 1 0 1.8l-15 9A1 1 0 0 1 5 21Z"/></svg>Watch demo</a></nav>
+  </div>
+</header>
+<main class="home">
+
+<section class="hero">
+  <div class="intro">
+    <h1>Capture the <em>whole page.</em></h1>
+    <p>Take full-page screenshots, mark up details and record walkthroughs in Chrome. Save your work on your device without an account.</p>
+  </div>
+  <div class="gallery">
+    <nav aria-label="Preview a feature" class="modes">
+      <a href="assets/01-editor.webp" data-alt="An arrow and numbered callout point to a button in the FullSnap Pro editor." aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1z M14 6l4 4"/></svg>Annotate</a>
+      <a href="assets/02-side-panel.webp" data-alt="The side panel shows capture modes beside a mountain guide."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5 M9 9h6v6H9Z"/></svg>Capture</a>
+      <a href="assets/03-differences.webp" data-alt="A comparison highlights changed pixels in pink around the button."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7v14H3zM14 5h7v14h-7z"/></svg>Compare</a>
+      <a href="assets/04-browser-frame.webp" data-alt="The edited screenshot sits in a browser frame on a lavender background."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M3 9h18M7 6.5h.1"/></svg>Frame</a>
+      <a href="assets/05-recorder.webp" data-alt="The recorder shows the shared page and optional microphone, camera and audio controls."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3z M15 10l6-4v12l-6-4z"/></svg>Record</a>
+    </nav>
+    <div class="preview" aria-live="polite">
+      <img id="screen" src="assets/01-editor.webp" alt="An arrow and numbered callout point to a button in the FullSnap Pro editor." width="1280" height="800" fetchpriority="high">
+    </div>
+  </div>
+</section>
+<section id="features">
+  <h2>From screenshot to bug report</h2>
+  <div class="grid">
+    <div><h3>Capture a layout</h3><p>Select a page, element or scrolling panel. Check five viewport sizes or save several tabs to a local project.</p></div>
+    <div><h3>Point out a change</h3><p>Compare two screenshots and see changed pixels in pink. Add numbered arrows or cover sensitive text before sharing.</p></div>
+    <div><h3>Record the steps</h3><p>Choose a tab, window or screen. Add your voice or camera, trim the clip and save a video or short silent GIF.</p></div>
+    <div><h3>Copy text offline</h3><p>Extract English text from an image or read a QR code directly in the editor.</p></div>
+    <div><h3>Export a clean copy</h3><p>Add a browser frame, download a PNG, JPEG or WebP, or save a long page as a single sheet or an A4 PDF.</p></div>
+    <div><h3>Share with your team</h3><p>Review page details and notes, then download a report or confirm sharing with GitHub or Jira Cloud.</p></div>
+  </div>
+  <a class="guide" href="support.html">Read the capture guide <span aria-hidden="true">→</span></a>
+</section>
+<dialog aria-label="FullSnap Pro demo">
+  <form method="dialog"><strong>FullSnap Pro · 36 seconds</strong><button aria-label="Close video">×</button></form>
+  <video controls playsinline preload="none" src="assets/tour.mp4">
+    <track kind="captions" label="English" srclang="en" src="assets/tour.vtt">
+  </video>
+</dialog>
+</main>
+<footer>
+  <div class="bar"><span>FullSnap Pro by TigerDev Studio</span>
+    <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav>
+  </div>
+</footer>
+</body>
+</html>
