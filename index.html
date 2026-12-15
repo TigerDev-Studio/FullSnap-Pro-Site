@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro | Full-page screenshots and screen recording for Chrome</title>
-  <meta name="description" content="Capture a whole page, mark up a screenshot or record a walkthrough in Chrome. Save images, PDFs and videos on your device.">
+  <meta name="description" content="Capture full pages or selected areas in Chrome, combine screenshots in one PDF and record a tab or a region with optional audio and camera.">
   <meta property="og:title" content="FullSnap Pro | Full-page screenshots and screen recording for Chrome">
-  <meta property="og:description" content="Capture a whole page, mark up a screenshot or record a walkthrough in Chrome. Save images, PDFs and videos on your device.">
+  <meta property="og:description" content="Capture full pages or selected areas in Chrome, combine screenshots in one PDF and record a tab or a region with optional audio and camera.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
@@ -25,16 +25,17 @@
 
 <section class="hero">
   <div class="intro">
+    <span class="version">FullSnap Pro 0.4.0 for Chrome</span>
     <h1>Capture the <em>whole page.</em></h1>
-    <p>Take full-page screenshots, mark up details and record walkthroughs in Chrome. Save your work on your device without an account.</p>
+    <p>Combine several pages in one PDF or record just the area you choose. Edit and export on your device without a FullSnap account.</p>
   </div>
   <div class="gallery">
     <nav aria-label="Preview a feature" class="modes">
       <a href="assets/01-editor.webp" data-alt="An arrow and numbered callout point to a button in the FullSnap Pro editor." aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1z M14 6l4 4"/></svg>Annotate</a>
       <a href="assets/02-side-panel.webp" data-alt="The side panel shows capture modes beside a mountain guide."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5 M9 9h6v6H9Z"/></svg>Capture</a>
       <a href="assets/03-differences.webp" data-alt="A comparison highlights changed pixels in pink around the button."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7v14H3zM14 5h7v14h-7z"/></svg>Compare</a>
-      <a href="assets/04-browser-frame.webp" data-alt="The edited screenshot sits in a browser frame on a lavender background."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3z M3 9h18M7 6.5h.1"/></svg>Frame</a>
-      <a href="assets/05-recorder.webp" data-alt="The recorder shows the shared page and optional microphone, camera and audio controls."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3z M15 10l6-4v12l-6-4z"/></svg>Record</a>
+      <a href="assets/04-pdf.webp" data-alt="Two screenshots in a PDF draft with controls to reorder, remove or download them."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h9l4 4v11H7z M15 3v5h5 M4 6v15h12 M10 12h7 M10 15h4"/></svg>PDF</a>
+      <a href="assets/05-recorder.webp" data-alt="A movable recorder beside a selected 800 by 400 pixel area, with audio, microphone and camera controls."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3z M15 10l6-4v12l-6-4z"/></svg>Record</a>
     </nav>
     <div class="preview" aria-live="polite">
       <img id="screen" src="assets/01-editor.webp" alt="An arrow and numbered callout point to a button in the FullSnap Pro editor." width="1280" height="800" fetchpriority="high">
@@ -42,13 +43,13 @@
   </div>
 </section>
 <section id="features">
-  <h2>From screenshot to bug report</h2>
+  <h2>Capture, edit and share</h2>
   <div class="grid">
     <div><h3>Capture a layout</h3><p>Select a page, element or scrolling panel. Check five viewport sizes or save several tabs to a local project.</p></div>
-    <div><h3>Point out a change</h3><p>Compare two screenshots and see changed pixels in pink. Add numbered arrows or cover sensitive text before sharing.</p></div>
-    <div><h3>Record the steps</h3><p>Choose a tab, window or screen. Add your voice or camera, trim the clip and save a video or short silent GIF.</p></div>
+    <div><h3>Point out a change</h3><p>Compare two screenshots and see changed pixels in pink. Add arrows and numbered markers or cover sensitive text before sharing.</p></div>
+    <div><h3>Record a selected area</h3><p>Drag the recorder into place. Choose a tab, area, window or screen. Set the volume, microphone and face camera, then stop to preview and trim.</p></div>
     <div><h3>Copy text offline</h3><p>Extract English text from an image or read a QR code directly in the editor.</p></div>
-    <div><h3>Export a clean copy</h3><p>Add a browser frame, download a PNG, JPEG or WebP, or save a long page as a single sheet or an A4 PDF.</p></div>
+    <div><h3>Save several pages in one PDF</h3><p>Collect full pages and selected areas as you browse. Review the order, remove unwanted images and export one PDF with individual pages or A4 sheets.</p></div>
     <div><h3>Share with your team</h3><p>Review page details and notes, then download a report or confirm sharing with GitHub or Jira Cloud.</p></div>
   </div>
   <a class="guide" href="support.html">Read the capture guide <span aria-hidden="true">→</span></a>
