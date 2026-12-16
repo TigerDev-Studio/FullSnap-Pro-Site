@@ -23,31 +23,38 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.5 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.6 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. Keep that tab active during capture.</aside>
-<nav class="topics" aria-label="Help topics"><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#edit">PDF editor</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<nav class="topics" aria-label="Help topics"><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
 <h2 id="backup">How do I back up to my Google Drive?</h2>
 <p>FullSnap saves locally by default. Connecting your account lets you choose what to upload. Automatic backups stay off until you turn them on.</p>
 <ol>
 <li>Open <strong>Dashboard and history</strong>. Check individual screenshots or filter by project if you only want part of your history.</li>
 <li>Choose <strong>Google Drive → Connect Google Drive</strong>. Allow access to Google’s API in Chrome and review the Google consent screen. Check that the email shown in FullSnap is yours.</li>
 <li>Under <strong>Back up</strong>, choose <strong>Selected screenshots</strong>, <strong>Current project</strong> (when filtered) or <strong>All saved data</strong>. Review the checkboxes for your continuous PDF draft and preferences.</li>
-<li>Choose <strong>Save to my Drive</strong>, confirm the account and keep the tab open until the upload finishes. Choose <strong>Open folder</strong> to find your ZIP in <strong>My Drive / FullSnap Pro</strong>.</li>
+<li>Choose <strong>Save to my Drive</strong>, enter a backup name and choose <strong>Save backup</strong>. Keep this tab open until the upload finishes. FullSnap adds the local date and time to the ZIP name. Choose <strong>Open FullSnap Pro folder</strong> to find it in <strong>My Drive / FullSnap Pro</strong>.</li>
 </ol>
-<p><strong>Prefer a local copy?</strong> Choose <strong>Download backup ZIP</strong> without signing in. You can use <strong>Open Drive</strong> to upload the ZIP yourself. Keep it intact for restore. Backups are limited to 256 MiB each. Split larger collections by project or selection.</p>
+<p><strong>Prefer a local copy?</strong> Choose <strong>Download backup ZIP</strong> without signing in. You can use <strong>Open Drive</strong> to upload the ZIP yourself. Keep it intact for restore. Each manual ZIP can hold up to 256 MiB. Split larger collections by project or selection, or use automatic backup.</p>
 <p><strong>Need a single file?</strong> Choose <strong>Save to Drive</strong> in the screenshot editor, PDF review or video preview. You can open these files directly in Drive. Recordings are saved separately and are never included in backup ZIPs.</p>
 <h2 id="automatic">How do automatic backups work?</h2>
-<p>Start with a backup of <strong>All saved data</strong> to keep your existing screenshots. Then turn on <strong>Automatically back up new history</strong>. While Chrome runs, FullSnap checks for new saved images about every five minutes. Choose <strong>Back up new items now</strong> to run a check immediately.</p>
-<p>Automatic backups include batch and watch captures, which may contain unredacted information. To include the whole draft when it changes, also select <strong>Also back up changes to the PDF draft</strong>. Save a new manual backup to include updated preferences. Deleting local items leaves earlier backups in Drive.</p>
-<h2 id="restore">How do I restore on another computer?</h2>
+<p>FullSnap keeps one <strong>My Drive / FullSnap Pro / Automatic Backup</strong> folder. It saves individual PNGs, so adding a sixth screenshot leaves the first five untouched. The folder can grow beyond 256 MiB as long as you have space in Drive.</p>
 <ol>
-<li>Open <strong>Dashboard and history → Google Drive</strong>. Connect the same Google account and choose <strong>Restore</strong>. Pick a manual or automatic backup. For a downloaded ZIP, choose <strong>Open backup ZIP</strong>.</li>
-<li>Review the contents and choose <strong>Restore missing items</strong>. If you have several backups, start with the full backup, then restore newer automatic backups in date order.</li>
+<li>Open <strong>Dashboard and history → Google Drive</strong> and connect your account. To start with your current local screenshots, check <strong>Include existing local screenshots when enabling</strong> first.</li>
+<li>Turn on <strong>Automatically back up new screenshots</strong> and confirm the account. Batch and watch captures can contain unredacted information. Turn on <strong>Also back up changes to the PDF draft</strong> separately if you want draft pages included.</li>
+<li>Choose <strong>Back up now</strong> or let Chrome check about every five minutes while it runs. The panel shows the item count and the date and time of the last successful update.</li>
 </ol>
-<p>Existing screenshots and draft pages stay in place. Missing draft pages are appended. Only select the preferences checkbox if you want to replace your current settings.</p>
+<p>When you edit a draft page, FullSnap updates that image. Reordering pages or moving a capture between projects updates only its details. Local deletions leave Drive copies in place. Keep the folder private and avoid changing the backup files in Drive.</p>
+<p><strong>Upgrading from an earlier version?</strong> FullSnap imports compatible private automatic ZIPs and keeps the originals, which still use Drive space. If an import fails, new uploads can continue. Fix the problem and choose <strong>Back up now</strong> to retry. Manual ZIPs remain separate.</p>
+<h2 id="restore">How do I restore some or all of my captures?</h2>
+<ol>
+<li>On the destination computer, open <strong>Dashboard and history → Google Drive</strong>. Connect the same Google account and choose <strong>Restore → Automatic Backup</strong>.</li>
+<li>Choose <strong>Select all</strong> or search by label or project. Check individual items or use <strong>Select matching</strong> across all result pages. Check the selection count before continuing.</li>
+<li>Choose <strong>Restore missing items</strong>. FullSnap downloads only the selected items missing on this device. Existing screenshots and draft pages stay in place. Missing draft pages are appended in their saved order. If interrupted, repeat the restore to continue.</li>
+</ol>
+<p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.5 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.6 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>
@@ -61,9 +68,12 @@
 <li>Browse to another page and choose <strong>Capture next page</strong>. Change the capture type any time. You can also choose Add to PDF &amp; continue from the editor.</li>
 <li>Open <strong>Review PDF</strong>. Move or remove captures and choose one screenshot per page or A4 sheets. Choose <strong>Download PDF</strong>.</li>
 </ol>
-<p>Your draft stays on this device after download. Use Clear draft before starting a fresh document. This leaves your downloaded files and history intact.</p>
+<p>In the editor, Single PDF and A4 PDF show a loading indicator while preparing the export. Your draft stays on this device after download. Use Clear draft before starting a fresh document. This leaves your downloaded files and history intact.</p>
+<h2 id="editor">How do I type on a screenshot?</h2>
+<p>Choose <strong>Text</strong> and click where you want to type. Press <strong>Shift + Enter</strong> for a new line, <strong>Enter</strong> to apply the text or <strong>Esc</strong> to cancel. Use the HEX field to enter a colour. Numbered markers automatically use black or white text for contrast.</p>
+<p>Use <strong>Ctrl + Z</strong> to undo and <strong>Ctrl + Shift + Z</strong> or <strong>Ctrl + Y</strong> to redo. On Mac, use Command in place of Ctrl. In Canvas &amp; branding, press Enter to apply the current setting.</p>
 <h2 id="edit">How do I edit a screenshot in Continuous capture?</h2>
-<p><strong>Before adding a page</strong> — Turn on <strong>Edit before adding</strong> in the side panel. Capture a full page or a selected area, then crop, annotate or redact it. Choose <strong>Add to PDF &amp; continue</strong> to save and return to the website. Cancel skips this capture. Chrome remembers this setting on your device. Leave it off to add captures immediately.</p>
+<p>Turn on <strong>Edit before adding</strong> in the side panel. Capture a full page or selected area and make your edits. Choose <strong>Add to PDF &amp; continue</strong>. The editor stays open and shows your updated page count. Adding the same image again shows its existing page number. Choose <strong>Back to page</strong> when you’re ready to capture the next page.</p>
 <p><strong>After adding a page</strong> — Open <strong>Review PDF</strong>. Choose <strong>Edit</strong> beside the screenshot or <strong>Edit screenshot</strong> in its preview. Choose <strong>Save changes</strong> to replace just that screenshot in its current position. Cancel keeps the previous image.</p>
 <p>Saved edits become part of the image. Keep a separate copy if you need the original. If the page changed in another tab, reopen it from the current draft before editing again. Download a fresh PDF to include your changes.</p>
 <h2>Where is my screenshot?</h2><p>Captures normally open in an editor tab. Download a copy, export a PDF or choose Save to history before refreshing. Batch and watch captures are saved directly in Dashboard &amp; history. Choose Delete for an individual image or Clear history for all projects.</p>
