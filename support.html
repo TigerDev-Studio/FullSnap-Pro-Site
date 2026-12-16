@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro help | TigerDev Studio</title>
-  <meta name="description" content="Get started with FullSnap Pro for Chrome, troubleshoot captures and recordings, and contact TigerDev Studio.">
+  <meta name="description" content="Back up FullSnap Pro to your own Google Drive, restore screenshots, manage device sizes, connect Jira and troubleshoot recordings.">
   <meta property="og:title" content="FullSnap Pro help | TigerDev Studio">
-  <meta property="og:description" content="Get started with FullSnap Pro for Chrome, troubleshoot captures and recordings, and contact TigerDev Studio.">
+  <meta property="og:description" content="Back up FullSnap Pro to your own Google Drive, restore screenshots, manage device sizes, connect Jira and troubleshoot recordings.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
@@ -23,8 +23,22 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.1 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.4 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. Keep that tab active during capture.</aside>
+<h2 id="backup">How do I back up to my Google Drive?</h2>
+<p>FullSnap Pro 0.4.4 uses manual uploads. Files stay on your device until you upload them. This release does not sign in to Google or run automatic backups.</p>
+<ol>
+<li>Open <strong>Dashboard and history</strong> from the toolbar. Check the screenshots you want or filter by project. Choose <strong>Google Drive → Back up</strong>.</li>
+<li>Choose selected screenshots, the current project or all saved data. Review the item count, PDF draft and preferences. Choose <strong>Download backup ZIP</strong>.</li>
+<li>Choose <strong>Open Drive</strong>, check the Google account shown and upload the ZIP to a private folder in My Drive. Keep the ZIP intact for restore.</li>
+</ol>
+<p>Each ZIP can hold up to 256 MiB. For a larger collection, make smaller backups. Recordings are separate. Download them from the video preview before closing the tab.</p>
+<h2 id="restore">How do I restore on another computer?</h2>
+<p>Download your backup ZIP from the same Google account. In FullSnap Pro open <strong>Dashboard and history → Google Drive → Restore → Open backup ZIP</strong>. Review the contents and choose <strong>Restore missing items</strong>. Use your backup ZIP, not the extension installer.</p>
+<p>Existing screenshots and draft pages stay in place. Missing draft pages are added at the end. Select the preferences checkbox only if you want to replace your settings. Deleting local history leaves files in Drive unchanged.</p>
+<h2 id="devices">How do I capture different device sizes?</h2>
+<p>Open <strong>Responsive &amp; batch → Manage devices</strong>. Search for presets or choose <strong>Add custom device</strong> and save a name, width and height. Check the sizes you want and choose <strong>Apply selection</strong>.</p>
+<p>Choose <strong>Viewport</strong>, <strong>Full page</strong> or <strong>Selected area</strong>. Use <strong>Capture preset</strong> for one size or <strong>Save selected</strong> for a batch. For an area, drag once and check each result. Layout changes can move content within the selected rectangle.</p>
 <h2>How do I combine several pages in one PDF?</h2>
 <ol>
 <li>In <strong>Continuous capture</strong>, select Full page or Selected area, then choose <strong>Capture first page</strong>. For an area, drag over the part you need.</li>
@@ -46,6 +60,9 @@
 <p>Before starting, choose audio, volume, microphone or face camera and approve Chrome’s prompts. Tab audio covers the whole tab even when recording a small area. Shared audio depends on Chrome, the source and your operating system. For cursor effects, hold Alt and drag to draw. Alt+C clears drawings.</p>
 <h2>Where do I preview my video?</h2>
 <p>Keep the small controls open. Choose <strong>Stop</strong> or press <strong>Alt+Shift+X</strong> to open the preview in a new tab. Trim or download before closing it. Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance.</p>
+<h2 id="jira">How do I connect Jira Cloud?</h2>
+<p>In the editor, choose <strong>Send to Jira</strong>, paste a Jira Cloud site or issue link and choose <strong>Connect Jira</strong>. Allow access to that site. If needed, sign in on Jira using your usual account or company SSO. Keep the Jira tab open in the same Chrome window and reconnect from the editor.</p>
+<p>Check the site and account. Choose <strong>Create ticket</strong> or <strong>Existing issue</strong>, review the image and confirm. If your organization restricts access, use <strong>Copy &amp; open Jira</strong> and paste the screenshot yourself.</p>
 <h2>How do I share safely?</h2><p>Redact private data and check notes and URLs separately. GitHub API uploads commit an image to a branch. To avoid a commit, use GitHub issue draft. If Jira created an issue but its attachment failed, retry using the existing issue key.</p>
 <h2>Contact TigerDev Studio</h2><p>Use the developer contact on the FullSnap Pro Chrome Web Store listing. Include Chrome and extension versions, operating system, steps and expected result. Remove private URLs, tokens, personal information and customer data.</p>
 
