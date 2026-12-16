@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro help | TigerDev Studio</title>
-  <meta name="description" content="Back up FullSnap Pro to your own Google Drive, restore screenshots, manage device sizes, connect Jira and troubleshoot recordings.">
+  <meta name="description" content="Connect Google Drive, choose automatic or manual backups, restore screenshots and PDF drafts, and get help with recording, device sizes and Jira.">
   <meta property="og:title" content="FullSnap Pro help | TigerDev Studio">
-  <meta property="og:description" content="Back up FullSnap Pro to your own Google Drive, restore screenshots, manage device sizes, connect Jira and troubleshoot recordings.">
+  <meta property="og:description" content="Connect Google Drive, choose automatic or manual backups, restore screenshots and PDF drafts, and get help with recording, device sizes and Jira.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
@@ -23,19 +23,35 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.4 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.5 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. Keep that tab active during capture.</aside>
+<nav class="topics" aria-label="Help topics"><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#edit">PDF editor</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
 <h2 id="backup">How do I back up to my Google Drive?</h2>
-<p>FullSnap Pro 0.4.4 uses manual uploads. Files stay on your device until you upload them. This release does not sign in to Google or run automatic backups.</p>
+<p>FullSnap saves locally by default. Connecting your account lets you choose what to upload. Automatic backups stay off until you turn them on.</p>
 <ol>
-<li>Open <strong>Dashboard and history</strong> from the toolbar. Check the screenshots you want or filter by project. Choose <strong>Google Drive → Back up</strong>.</li>
-<li>Choose selected screenshots, the current project or all saved data. Review the item count, PDF draft and preferences. Choose <strong>Download backup ZIP</strong>.</li>
-<li>Choose <strong>Open Drive</strong>, check the Google account shown and upload the ZIP to a private folder in My Drive. Keep the ZIP intact for restore.</li>
+<li>Open <strong>Dashboard and history</strong>. Check individual screenshots or filter by project if you only want part of your history.</li>
+<li>Choose <strong>Google Drive → Connect Google Drive</strong>. Allow access to Google’s API in Chrome and review the Google consent screen. Check that the email shown in FullSnap is yours.</li>
+<li>Under <strong>Back up</strong>, choose <strong>Selected screenshots</strong>, <strong>Current project</strong> (when filtered) or <strong>All saved data</strong>. Review the checkboxes for your continuous PDF draft and preferences.</li>
+<li>Choose <strong>Save to my Drive</strong>, confirm the account and keep the tab open until the upload finishes. Choose <strong>Open folder</strong> to find your ZIP in <strong>My Drive / FullSnap Pro</strong>.</li>
 </ol>
-<p>Each ZIP can hold up to 256 MiB. For a larger collection, make smaller backups. Recordings are separate. Download them from the video preview before closing the tab.</p>
+<p><strong>Prefer a local copy?</strong> Choose <strong>Download backup ZIP</strong> without signing in. You can use <strong>Open Drive</strong> to upload the ZIP yourself. Keep it intact for restore. Backups are limited to 256 MiB each. Split larger collections by project or selection.</p>
+<p><strong>Need a single file?</strong> Choose <strong>Save to Drive</strong> in the screenshot editor, PDF review or video preview. You can open these files directly in Drive. Recordings are saved separately and are never included in backup ZIPs.</p>
+<h2 id="automatic">How do automatic backups work?</h2>
+<p>Start with a backup of <strong>All saved data</strong> to keep your existing screenshots. Then turn on <strong>Automatically back up new history</strong>. While Chrome runs, FullSnap checks for new saved images about every five minutes. Choose <strong>Back up new items now</strong> to run a check immediately.</p>
+<p>Automatic backups include batch and watch captures, which may contain unredacted information. To include the whole draft when it changes, also select <strong>Also back up changes to the PDF draft</strong>. Save a new manual backup to include updated preferences. Deleting local items leaves earlier backups in Drive.</p>
 <h2 id="restore">How do I restore on another computer?</h2>
-<p>Download your backup ZIP from the same Google account. In FullSnap Pro open <strong>Dashboard and history → Google Drive → Restore → Open backup ZIP</strong>. Review the contents and choose <strong>Restore missing items</strong>. Use your backup ZIP, not the extension installer.</p>
-<p>Existing screenshots and draft pages stay in place. Missing draft pages are added at the end. Select the preferences checkbox only if you want to replace your settings. Deleting local history leaves files in Drive unchanged.</p>
+<ol>
+<li>Open <strong>Dashboard and history → Google Drive</strong>. Connect the same Google account and choose <strong>Restore</strong>. Pick a manual or automatic backup. For a downloaded ZIP, choose <strong>Open backup ZIP</strong>.</li>
+<li>Review the contents and choose <strong>Restore missing items</strong>. If you have several backups, start with the full backup, then restore newer automatic backups in date order.</li>
+</ol>
+<p>Existing screenshots and draft pages stay in place. Missing draft pages are appended. Only select the preferences checkbox if you want to replace your current settings.</p>
+<h2 id="drive-help">What if Drive won’t connect?</h2>
+<ul>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.5 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
+<li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
+</ul>
+<p>To stop future automatic uploads, turn off automatic backups or choose <strong>Disconnect</strong>. Files already in Drive stay there. See <a href="privacy.html#backups">Google Drive access and deletion</a> to revoke access or remove copies.</p>
 <h2 id="devices">How do I capture different device sizes?</h2>
 <p>Open <strong>Responsive &amp; batch → Manage devices</strong>. Search for presets or choose <strong>Add custom device</strong> and save a name, width and height. Check the sizes you want and choose <strong>Apply selection</strong>.</p>
 <p>Choose <strong>Viewport</strong>, <strong>Full page</strong> or <strong>Selected area</strong>. Use <strong>Capture preset</strong> for one size or <strong>Save selected</strong> for a batch. For an area, drag once and check each result. Layout changes can move content within the selected rectangle.</p>
@@ -53,13 +69,13 @@
 <h2>Where is my screenshot?</h2><p>Captures normally open in an editor tab. Download a copy, export a PDF or choose Save to history before refreshing. Batch and watch captures are saved directly in Dashboard &amp; history. Choose Delete for an individual image or Clear history for all projects.</p>
 <h2>Why did capture fail?</h2><p>Use a standard web page. Browser settings, store pages and some protected content cannot be captured. Close DevTools before responsive capture. Use Scroll box for an inner scrolling area. If moving content or an infinite page breaks an image, try Viewport. Click the toolbar icon again after changing tabs.</p>
 <h2>How do I stop a watch?</h2><p>Open QA &amp; monitoring and choose Stop watching. Clocks, video and scrolling can trigger captures. Clear old images in the dashboard.</p>
-<h2>How do I record only part of my tab?</h2>
+<h2 id="record">How do I record only part of my tab?</h2>
 <p>On an ordinary web page, choose <strong>Record video</strong>. Drag the panel by its header. Choose <strong>Area</strong>, draw a rectangle and check the outline. Press Esc to cancel a selection. Resizing the viewport or leaving the page can stop area recording.</p>
 <p>Choose <strong>This tab</strong> for the entire tab. For <strong>Window / screen</strong>, start recording and use the small controls to open Chrome’s sharing dialog. Minimize the controls when sharing your whole desktop.</p>
 <h2>Can I record audio or add my camera?</h2>
 <p>Before starting, choose audio, volume, microphone or face camera and approve Chrome’s prompts. Tab audio covers the whole tab even when recording a small area. Shared audio depends on Chrome, the source and your operating system. For cursor effects, hold Alt and drag to draw. Alt+C clears drawings.</p>
 <h2>Where do I preview my video?</h2>
-<p>Keep the small controls open. Choose <strong>Stop</strong> or press <strong>Alt+Shift+X</strong> to open the preview in a new tab. Trim or download before closing it. Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance.</p>
+<p>Keep the small controls open. Choose <strong>Stop</strong> or press <strong>Alt+Shift+X</strong> to open the preview in a new tab. Download a trimmed copy or choose <strong>Save to Drive</strong> for the original recording before closing the preview. Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance.</p>
 <h2 id="jira">How do I connect Jira Cloud?</h2>
 <p>In the editor, choose <strong>Send to Jira</strong>, paste a Jira Cloud site or issue link and choose <strong>Connect Jira</strong>. Allow access to that site. If needed, sign in on Jira using your usual account or company SSO. Keep the Jira tab open in the same Chrome window and reconnect from the editor.</p>
 <p>Check the site and account. Choose <strong>Create ticket</strong> or <strong>Existing issue</strong>, review the image and confirm. If your organization restricts access, use <strong>Copy &amp; open Jira</strong> and paste the screenshot yourself.</p>

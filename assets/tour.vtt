@@ -2,7 +2,7 @@ WEBVTT
 
 1
 00:00:00.000 --> 00:00:04.000
-Take a screenshot, build a PDF or record a
+Capture a page, build a PDF or record a
 walkthrough in Chrome.
 
 2
@@ -11,42 +11,42 @@ Choose Full page or Selected area. Turn on
 Edit before adding.
 
 3
-00:00:08.000 --> 00:00:12.000
-Crop or redact the screenshot. Choose Add to
-PDF & continue.
+00:00:08.000 --> 00:00:11.000
+Point out a change with an arrow or a
+numbered marker.
 
 4
-00:00:12.000 --> 00:00:15.000
-Open the next page and add another
-screenshot to the same PDF.
+00:00:11.000 --> 00:00:15.000
+Edit and reorder the pages in your draft
+before you download it.
 
 5
 00:00:15.000 --> 00:00:18.000
-Open Review PDF. Choose Edit on any capture
-in the draft.
+Choose device sizes or add a custom width
+and height.
 
 6
-00:00:18.000 --> 00:00:22.000
-Add an arrow or a numbered marker. Save
-changes updates the page in place.
+00:00:18.000 --> 00:00:21.000
+Compare two images. Changed pixels appear in
+pink.
 
 7
-00:00:22.000 --> 00:00:25.000
-Check the order and layout, then download
-your PDF.
-
-8
-00:00:25.000 --> 00:00:28.000
-Move the recorder by its header. Choose a
-tab, window or screen.
-
-9
-00:00:28.000 --> 00:00:31.000
+00:00:21.000 --> 00:00:24.000
 Drag across the part of the tab you want to
 record.
 
-10
-00:00:31.000 --> 00:00:36.000
+8
+00:00:24.000 --> 00:00:28.000
 Choose tab audio, microphone or camera. Stop
-to preview in a new tab.
+to preview.
+
+9
+00:00:28.000 --> 00:00:32.000
+Use a Jira Cloud tab to attach a screenshot
+to a ticket.
+
+10
+00:00:32.000 --> 00:00:36.000
+Connect Google Drive to save selected
+captures or back up new ones automatically.
 
