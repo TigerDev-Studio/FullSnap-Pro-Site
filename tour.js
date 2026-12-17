@@ -24,3 +24,64 @@ if (dialog.showModal && video.canPlayType('video/mp4')) {
     if (event.target === dialog) dialog.close();
   });
 }
+
+// Local practice surface. Only the first numbered marker moves.
+const sample=document.querySelector('.sample');
+const board=sample.querySelector('.sample-board');
+const marker=sample.querySelector('#marker');
+const swatches=sample.querySelectorAll('[data-color]');
+const removeMarker=sample.querySelector('#remove-marker');
+const resetMarker=sample.querySelector('#reset-marker');
+sample.hidden=false;
+
+function colorMarker(color) {
+  marker.style.backgroundColor=color;
+  for (const swatch of swatches)
+    swatch.setAttribute('aria-pressed',String(swatch.dataset.color===color));
+}
+for (const swatch of swatches) {
+  swatch.style.setProperty('--color',swatch.dataset.color);
+  swatch.addEventListener('click',()=>colorMarker(swatch.dataset.color));
+}
+function showMarker(visible) {
+  marker.hidden=!visible;
+  for (const control of [...swatches,removeMarker]) control.disabled=!visible;
+  if (visible) {
+    marker.style.left=marker.style.top='';
+    colorMarker(swatches[0].dataset.color);
+  }
+  (visible?marker:resetMarker).focus({preventScroll:true});
+}
+resetMarker.addEventListener('click',()=>showMarker(true));
+removeMarker.addEventListener('click',()=>showMarker(false));
+
+function place(x,y) {
+  const clamp=(value,size)=>Math.max(22,Math.min(value,size-22))/size*100+'%';
+  marker.style.left=clamp(x,board.clientWidth);
+  marker.style.top=clamp(y,board.clientHeight);
+}
+let grab;
+marker.addEventListener('pointerdown',e=>{
+  if (!e.isPrimary || e.button!==0) return;
+  marker.setPointerCapture(e.pointerId);
+  const rect=marker.getBoundingClientRect();
+  grab={x:e.clientX-rect.left-rect.width/2,y:e.clientY-rect.top-rect.height/2};
+});
+marker.addEventListener('pointermove',e=>{
+  if (!grab || !marker.hasPointerCapture(e.pointerId)) return;
+  const rect=board.getBoundingClientRect();
+  place(e.clientX-rect.left-grab.x,e.clientY-rect.top-grab.y);
+});
+marker.addEventListener('lostpointercapture',()=>{grab=null});
+marker.addEventListener('keydown',e=>{
+  if (e.key==='Delete' || e.key==='Backspace') {
+    e.preventDefault();
+    showMarker(false);
+    return;
+  }
+  const delta={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0]}[e.key];
+  if (!delta) return;
+  e.preventDefault();
+  const step=e.shiftKey?10:1;
+  place(marker.offsetLeft+delta[0]*step,marker.offsetTop+delta[1]*step);
+});

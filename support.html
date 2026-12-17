@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro help | TigerDev Studio</title>
-  <meta name="description" content="Connect Google Drive, choose automatic or manual backups, restore screenshots and PDF drafts, and get help with recording, device sizes and Jira.">
+  <meta name="description" content="Learn how to edit annotations with Select, capture scrolling sidebars and full pages, combine PDF drafts, record a screen and back up to Google Drive.">
   <meta property="og:title" content="FullSnap Pro help | TigerDev Studio">
-  <meta property="og:description" content="Connect Google Drive, choose automatic or manual backups, restore screenshots and PDF drafts, and get help with recording, device sizes and Jira.">
+  <meta property="og:description" content="Learn how to edit annotations with Select, capture scrolling sidebars and full pages, combine PDF drafts, record a screen and back up to Google Drive.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
@@ -23,9 +23,27 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.6 for Chrome</small>
-<aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. Keep that tab active during capture.</aside>
-<nav class="topics" aria-label="Help topics"><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<small>TigerDev Studio · FullSnap Pro 0.4.7 for Chrome</small>
+<aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. For a sidebar, choose Scroll box. Keep that tab active during capture.</aside>
+<nav class="topics" aria-label="Help topics"><a href="#select">Select tool</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<h2 id="select">How do I move or delete one annotation?</h2>
+<ol>
+<li>Choose <strong>Select</strong> at the top of the left toolbar or press <strong>V</strong>. Click a number, text, arrow, pen stroke or shape to see its outline.</li>
+<li>Drag it to a new position. Use an arrow key to move one image pixel, or hold <strong>Shift</strong> to move ten. Moving number 1 leaves the other numbers in place.</li>
+<li>Change the color with the toolbar swatch or hex field. To change a text annotation, type in the selection panel. For blur, redaction and logos, you can move or delete the item.</li>
+<li>Click <strong>Delete</strong> or press <strong>Delete</strong> or <strong>Backspace</strong> to remove the selected item. Press <strong>Esc</strong> or click empty space to deselect.</li>
+</ol>
+<p><a href="./#select-demo">Try moving a marker</a> or see <a href="#editor">typing and undo shortcuts</a>. Selection works on annotations added in the open editor, including during continuous capture. Reopened images and PDF draft pages have earlier edits baked into the image. Check for exposed details after moving or deleting a redaction.</p>
+<h2 id="scroll-box">How do I capture a scrolling sidebar?</h2>
+<p>Open the panel and expand any hidden rows first. For example, on YouTube, open the left menu and choose <strong>Show more</strong> if needed.</p>
+<ol>
+<li>Choose <strong>Scroll box</strong> and hover over a row or icon until the whole panel is outlined.</li>
+<li>Click inside the outline. If you miss the panel, move over the list and try again. Press <strong>Esc</strong> to cancel.</li>
+<li>Keep the panel visible while FullSnap scrolls and stitches the image. It restores the scroll position when it finishes.</li>
+</ol>
+<h2 id="full-page">What if the page moves during capture?</h2>
+<p><strong>Full page</strong> checks the scroll position as it captures. If scrolling stalls or the page changes size, FullSnap can retry once using Chrome’s built-in screenshot feature. Chrome may briefly show a debugging notice. This also applies to full pages in Continuous capture.</p>
+<p>Keep the tab active. For an independently scrolling list, use <a href="#scroll-box">Scroll box</a>. For endless feeds or rapidly changing content, capture a viewport or selected area.</p>
 <h2 id="backup">How do I back up to my Google Drive?</h2>
 <p>FullSnap saves locally by default. Connecting your account lets you choose what to upload. Automatic backups stay off until you turn them on.</p>
 <ol>
@@ -54,7 +72,7 @@
 <p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.6 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.7 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>

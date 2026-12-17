@@ -5,30 +5,30 @@
   <meta name="google-site-verification" content="ag3whtfe3cIC7wEVebZSRpsIzIOSE-yM4G9OXUv_Im0" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro | Full-page screenshots and screen recording for Chrome</title>
-  <meta name="description" content="Capture full pages, combine screenshots in one PDF and record a tab or a region. Save locally or back up to your own Google Drive.">
+  <meta name="description" content="Capture full pages and scrolling sidebars, move annotations with Select, combine screenshots in a PDF and record a tab or region. Back up to your Google Drive.">
   <meta property="og:title" content="FullSnap Pro | Full-page screenshots and screen recording for Chrome">
-  <meta property="og:description" content="Capture full pages, combine screenshots in one PDF and record a tab or a region. Save locally or back up to your own Google Drive.">
+  <meta property="og:description" content="Capture full pages and scrolling sidebars, move annotations with Select, combine screenshots in a PDF and record a tab or region. Back up to your Google Drive.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css">
-  <script src="tour.js" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.7">
+  <script src="tour.js?v=0.4.7" defer></script>
 </head>
 <body>
 <header>
   <div class="bar">
     <a class="brand" href="./"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
-    <nav aria-label="Main"><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="demo" href="assets/tour.mp4?v=0.4.6"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.9l15 9a1 1 0 0 1 0 1.8l-15 9A1 1 0 0 1 5 21Z"/></svg>Watch demo</a></nav>
+    <nav aria-label="Main"><a href="#features">Features</a><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a class="demo" href="assets/tour.mp4?v=0.4.7"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.9l15 9a1 1 0 0 1 0 1.8l-15 9A1 1 0 0 1 5 21Z"/></svg>Watch demo</a></nav>
   </div>
 </header>
 <main class="home">
 
 <section class="hero">
   <div class="intro">
-    <a class="version" href="support.html#automatic">New in 0.4.6 · Incremental Drive backups <span aria-hidden="true">→</span></a>
+    <a class="version" href="#select-demo">New in 0.4.7 · Try the Select tool <span aria-hidden="true">→</span></a>
     <h1>Capture the <em>whole page.</em></h1>
-    <p>Type directly on screenshots, combine pages in one PDF or record part of a tab. Keep your work on this device or back it up to your Google Drive.</p>
+    <p>Capture a full page or just a scrolling sidebar. Move and recolor annotations, combine screenshots in a PDF or record part of a tab.</p>
   </div>
   <div class="gallery">
     <nav aria-label="Preview a feature" class="modes">
@@ -44,11 +44,37 @@
     </div>
   </div>
 </section>
+<section id="select-demo" aria-labelledby="select-title">
+  <div class="sample-copy">
+    <span>SELECT TOOL · 0.4.7</span>
+    <h2 id="select-title">Move the marker.</h2>
+    <p>Drag number 1 to the next stop, or focus it and use the arrow keys. Try a different color or delete it. Number 2 stays put.</p>
+    <a href="support.html#select">Learn the editor shortcuts <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="sample" hidden>
+    <div class="sample-board">
+      <div class="route" aria-hidden="true">
+        <div><b>Forest trail</b><span>09:00</span></div>
+        <div><b>Lake lookout</b><span>10:30</span></div>
+        <div><b>Riverside café</b><span>12:00</span></div>
+      </div>
+      <span class="marker fixed" aria-hidden="true">2</span>
+      <button class="marker" id="marker" type="button" aria-label="Marker 1. Drag or use arrow keys to move. Delete to remove.">1</button>
+    </div>
+    <div class="sample-tools" role="group" aria-label="Marker 1 controls">
+      <button data-color="#c52252" aria-label="Rose" aria-pressed="true"></button>
+      <button data-color="#5b3ce4" aria-label="Violet" aria-pressed="false"></button>
+      <button data-color="#006e62" aria-label="Teal" aria-pressed="false"></button>
+      <button id="remove-marker">Delete</button><button id="reset-marker">Reset</button>
+    </div>
+  </div>
+  <noscript>In the editor, press V to select an annotation and drag it into place.</noscript>
+</section>
 <section id="features">
   <h2>Capture, edit and share</h2>
   <div class="grid">
-    <div><h3>Capture a layout</h3><p>Capture a page, element or scrolling panel. Test a full page or selected area across <a href="support.html#devices">preset and custom device sizes</a>.</p></div>
-    <div><h3>Point out a change</h3><p><a href="support.html#editor">Type on the image</a>, enter a HEX colour or add numbered markers that stay readable on light and dark backgrounds. Compare screenshots and redact sensitive details.</p></div>
+    <div><h3>Capture a page or sidebar</h3><p><a href="support.html#scroll-box">Scroll box</a> outlines the panel before capture. Full page can recover when a layout shifts or scrolling stalls. Test layouts across <a href="support.html#devices">preset and custom device sizes</a>.</p></div>
+    <div><h3>Edit one annotation</h3><p>Press <strong>V</strong> to <a href="support.html#select">select a drawing</a>. Drag an arrow, edit text or change a marker’s hex color. Undo a change without starting over.</p></div>
     <div><h3>Record a selected area</h3><p>Drag the recorder into place. Choose a tab, area, window or screen. Set the volume, microphone and face camera, then stop to preview and trim.</p></div>
     <div><h3>Back up to Google Drive</h3><p>Save new and changed images in one private folder. <a href="support.html#restore">Restore everything or select individual captures</a> by label or project. You can also save a named ZIP.</p></div>
     <div><h3>Save several pages in one PDF</h3><p>Mix full pages and selected areas. <a href="support.html#edit">Add a page without leaving the editor</a>, check the page count and catch duplicates before you export.</p></div>
@@ -58,8 +84,8 @@
 </section>
 <dialog aria-label="FullSnap Pro demo">
   <form method="dialog"><strong>FullSnap Pro · 36 seconds</strong><button aria-label="Close video">×</button></form>
-  <video controls playsinline preload="none" src="assets/tour.mp4?v=0.4.6">
-    <track kind="captions" label="English" srclang="en" src="assets/tour.vtt?v=0.4.6">
+  <video controls playsinline preload="none" src="assets/tour.mp4?v=0.4.7">
+    <track kind="captions" label="English" srclang="en" src="assets/tour.vtt?v=0.4.7">
   </video>
 </dialog>
 </main>
