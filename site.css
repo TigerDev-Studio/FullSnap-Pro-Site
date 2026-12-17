@@ -17,6 +17,8 @@ a:hover { color: #311983; }
 .bar { min-height: 80px; gap: 16px; }
 .brand { font-size: 22px; font-weight: 760; letter-spacing: -.055em; }
 .brand img { margin-right: 9px; }
+.brand:hover { color: var(--purple); }
+.shortcut { margin-bottom: 18px; color: var(--muted); }
 .brand span { margin-left: .23em; color: var(--purple); }
 nav { gap: clamp(18px, 3vw, 38px); font-size: 15px; font-weight: 560; }
 nav a, .brand { color: inherit; text-decoration: none; }

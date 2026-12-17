@@ -11,13 +11,14 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/privacy.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/privacy.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.7-1">
+  <link rel="stylesheet" href="site.css?v=0.4.7-2">
+  <script src="dashboard.js?v=0.4.7" defer></script>
   
 </head>
 <body>
 <header>
   <div class="bar">
-    <a class="brand" href="./"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
+    <a class="brand" href="support.html#dashboard" title="Open Dashboard and history" aria-label="FullSnap Pro — Open Dashboard and history"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
     <nav aria-label="Main">
       <a href="./#features">Features</a>
       <a href="privacy.html" aria-current="page">Privacy</a>
@@ -47,6 +48,7 @@
 <li><strong>Batch and scheduled capture.</strong> When requested, the extension checks the selected tabs or captures several viewport sizes. A watch stores the selected tab ID, exact URL, comparison fingerprint, status and settings in session storage. It can save an unedited baseline, changed images or every scheduled sample to local history, including while the tab is in the background. Use Stop watching to end it. Closing or reloading the tab, navigation or ending the browser session also stops that watch.</li>
 </ul>
 <h2>Browser access</h2>
+<p>When you click the FullSnap Pro logo on this website, the site can ask the installed extension to open its local dashboard. The extension accepts this request from the active top-level homepage, help page or privacy page. It returns only whether the dashboard opened. The website cannot read your saved images or history through this shortcut.</p>
 <p>The extension uses temporary active-tab access and scripts for capture, selection, scrolling, page measurements, the movable recorder and visual effects. Full-page capture can load images from the page’s original providers. When scrolling stalls or the layout changes, FullSnap can use Chrome’s debugger interface to retry a full-page capture. Chrome may display a temporary debugging notice. The same interface supports wide images, selected tabs, scheduled captures, responsive sizes and optional console diagnostics. The extension requests tab-list access for a selected-tab batch. A side panel presents controls, and browser alarms schedule watches and optional automatic backups.</p>
 <h2>When data is shared</h2>
 <p>Copying sends data to your system clipboard. Downloads go to your chosen location. Your operating system, sync settings and other applications may retain these copies. The extension does not automatically send captures to TigerDev Studio.</p>
