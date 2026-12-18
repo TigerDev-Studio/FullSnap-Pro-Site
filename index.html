@@ -5,16 +5,16 @@
   <meta name="google-site-verification" content="ag3whtfe3cIC7wEVebZSRpsIzIOSE-yM4G9OXUv_Im0" />
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro | Full-page screenshots and screen recording for Chrome</title>
-  <meta name="description" content="Capture full pages and scrolling sidebars, move annotations with Select, combine screenshots in a PDF and record a tab or region. Back up to your Google Drive.">
+  <meta name="description" content="Capture full pages, reopen editable screenshots, build a PDF and record your screen. Inspect API calls and review screenshots with optional AI tools.">
   <meta property="og:title" content="FullSnap Pro | Full-page screenshots and screen recording for Chrome">
-  <meta property="og:description" content="Capture full pages and scrolling sidebars, move annotations with Select, combine screenshots in a PDF and record a tab or region. Back up to your Google Drive.">
-  <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
+  <meta property="og:description" content="Capture full pages, reopen editable screenshots, build a PDF and record your screen. Inspect API calls and review screenshots with optional AI tools.">
+  <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp?v=0.4.8">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.7-2">
-  <script src="dashboard.js?v=0.4.7" defer></script>
-  <script src="tour.js?v=0.4.7" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.8">
+  <script src="dashboard.js?v=0.4.8" defer></script>
+  <script src="tour.js?v=0.4.8" defer></script>
 </head>
 <body>
 <header>
@@ -24,7 +24,7 @@
       <a href="#features">Features</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html">Support</a>
-      <a class="demo" aria-label="Watch demo" title="Watch demo" href="assets/tour.mp4?v=0.4.7"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.9l15 9a1 1 0 0 1 0 1.8l-15 9A1 1 0 0 1 5 21Z"/></svg><span>Watch demo</span></a>
+      <a class="demo" aria-label="Watch demo" title="Watch demo" href="assets/tour.mp4?v=0.4.8"><svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M5 3a1 1 0 0 1 1.5-.9l15 9a1 1 0 0 1 0 1.8l-15 9A1 1 0 0 1 5 21Z"/></svg><span>Watch demo</span></a>
       <a class="chrome-store" href="https://chromewebstore.google.com/detail/kgfebdappfbcilhmklibflojndncfajl?utm_source=item-share-cb" target="_blank" rel="noopener" aria-label="Add FullSnap Pro to Chrome (opens Chrome Web Store in a new tab)" title="Add to Chrome">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
           <circle cx="12" cy="12" r="12" fill="#34a853"/>
@@ -42,27 +42,39 @@
 
 <section class="hero">
   <div class="intro">
-    <a class="version" href="#select-demo">New in 0.4.7 · Try the Select tool <span aria-hidden="true">→</span></a>
+    <a class="version" href="#updates">New in 0.4.8 · Explore AI and API tools <span aria-hidden="true">→</span></a>
     <h1>Capture the <em>whole page.</em></h1>
-    <p>Capture a full page or just a scrolling sidebar. Move and recolor annotations, combine screenshots in a PDF or record part of a tab.</p>
+    <p>Capture a scrolling page, mark what changed and share a PDF or recording. Reopen saved edits, inspect API calls or ask AI to review a screenshot.</p>
   </div>
   <div class="gallery">
     <nav aria-label="Preview a feature" class="modes">
-      <a href="assets/01-editor.webp" data-alt="A PDF draft page with a numbered arrow pointing to Explore the route and a Save changes button." aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1z M14 6l4 4"/></svg>Annotate</a>
-      <a href="assets/02-side-panel.webp" data-alt="Continuous capture with Edit before adding enabled in the side panel."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5 M9 9h6v6H9Z"/></svg>Capture</a>
+      <a href="assets/01-editor.webp?v=0.4.8" data-alt="A selected yellow arrow points to Explore the route. The editor shows Reverse arrow and Delete." aria-current="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16 17 3l4 4L8 20l-5 1z M14 6l4 4"/></svg>Annotate</a>
+      <a href="assets/02-side-panel.webp?v=0.4.8" data-alt="Continuous capture with Edit before adding enabled in the side panel."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5M8 20H3v-5 M9 9h6v6H9Z"/></svg>Capture</a>
+      <a href="assets/03-network.webp?v=0.4.8" data-alt="Network API Analysis lists six matching calls and highlights a 404 response."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-9 4 18 3-9h5"/></svg>Network</a>
+      <a href="assets/06-ai.webp?v=0.4.8" data-alt="Settings with ChatGPT selected and an option to set up or run the CLI."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 4 2 7 7 2-7 2-2 7-2-7-7-2 7-2zM19 2v6m-3-3h6"/></svg>AI setup</a>
       <a href="assets/03-differences.webp" data-alt="A comparison highlights changed pixels in pink around the button."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h7v14H3zM14 5h7v14h-7z"/></svg>Compare</a>
-      <a href="assets/04-pdf.webp" data-alt="A two-page PDF draft with an Edited badge on the first page and Edit controls on both pages."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h9l4 4v11H7z M15 3v5h5 M4 6v15h12 M10 12h7 M10 15h4"/></svg>PDF</a>
-      <a href="assets/05-recorder.webp" data-alt="A movable recorder beside a selected 800 by 400 pixel area, with audio, microphone and camera controls."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3z M15 10l6-4v12l-6-4z"/></svg>Record</a>
+      <a href="assets/04-pdf.webp?v=0.4.8" data-alt="A two-page PDF draft with an Edited badge on the first page and Edit controls on both pages."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h9l4 4v11H7z M15 3v5h5 M4 6v15h12 M10 12h7 M10 15h4"/></svg>PDF</a>
+      <a href="assets/05-recorder.webp?v=0.4.8" data-alt="A movable recorder beside a selected 800 by 400 pixel area, with audio, microphone and camera controls."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h12v12H3z M15 10l6-4v12l-6-4z"/></svg>Record</a>
       <a href="assets/06-backup.webp" data-alt="Google Drive backup options with two screenshots selected, the PDF draft included and a Connect Google Drive button."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a4.5 4.5 0 0 1-.4-9 6.5 6.5 0 0 1 12.7 1A4 4 0 0 1 18 18h-1M12 21V10m-4 4 4-4 4 4"/></svg>Drive</a>
     </nav>
     <div class="preview" aria-live="polite">
-      <img id="screen" src="assets/01-editor.webp" alt="A PDF draft page with a numbered arrow pointing to Explore the route and a Save changes button." width="1280" height="800" fetchpriority="high">
+      <img id="screen" src="assets/01-editor.webp?v=0.4.8" alt="A selected yellow arrow points to Explore the route. The editor shows Reverse arrow and Delete." width="1280" height="800" fetchpriority="high">
     </div>
   </div>
 </section>
+<section id="updates" aria-labelledby="update-title">
+  <h2 id="update-title">What’s new in 0.4.8</h2>
+  <div class="grid">
+    <div><h3>Keep editing saved captures</h3><p>Reopen a local screenshot or PDF draft. Resize a logo, edit a watermark or reverse an arrow. <a href="support.html#select">See which edits stay editable</a> after a crop or redaction.</p></div>
+    <div><h3>Check a failing API call</h3><p>Open <a href="support.html#network">Network API Analysis</a> in Monitoring. Match paths with wildcards or regular expressions, inspect payloads and response times, then export a filtered JSON summary.</p></div>
+    <div><h3>Review a screenshot with AI</h3><p>Ask for a summary, compare a reference or draft a Jira report. Use Gemini Nano on supported devices or <a href="support.html#ai">connect ChatGPT</a> for chat. Settings shows available account and usage details.</p></div>
+  </div>
+  <p class="shortcut">Connect ChatGPT, Gemini or Claude for <a href="support.html#diagnostics">page diagnostics, text extraction and sensitive-line checks</a>. You can also review API measurements. <a href="privacy.html#ai">See what each tool sends</a>.</p>
+</section>
+
 <section id="select-demo" aria-labelledby="select-title">
   <div class="sample-copy">
-    <span>SELECT TOOL · 0.4.7</span>
+    <span>TRY THE SELECT TOOL</span>
     <h2 id="select-title">Move the marker.</h2>
     <p>Drag number 1 to the next stop, or focus it and use the arrow keys. Try a different color or delete it. Number 2 stays put.</p>
     <a href="support.html#select">Learn the editor shortcuts <span aria-hidden="true">→</span></a>
@@ -90,10 +102,10 @@
   <h2>Capture, edit and share</h2>
   <div class="grid">
     <div><h3>Capture a page or sidebar</h3><p><a href="support.html#scroll-box">Scroll box</a> outlines the panel before capture. Full page can recover when a layout shifts or scrolling stalls. Test layouts across <a href="support.html#devices">preset and custom device sizes</a>.</p></div>
-    <div><h3>Edit one annotation</h3><p>Press <strong>V</strong> to <a href="support.html#select">select a drawing</a>. Drag an arrow, edit text or change a marker’s hex color. Undo a change without starting over.</p></div>
+    <div><h3>Edit one annotation</h3><p>Press <strong>V</strong> to <a href="support.html#select">select a drawing</a>. Drag an arrow, edit text or change a marker’s hex color. Compare two images to highlight changed pixels.</p></div>
     <div><h3>Record a selected area</h3><p>Drag the recorder into place. Choose a tab, area, window or screen. Set the volume, microphone and face camera, then stop to preview and trim.</p></div>
     <div><h3>Back up to Google Drive</h3><p>Save new and changed images in one private folder. <a href="support.html#restore">Restore everything or select individual captures</a> by label or project. You can also save a named ZIP.</p></div>
-    <div><h3>Save several pages in one PDF</h3><p>Mix full pages and selected areas. <a href="support.html#edit">Add a page without leaving the editor</a>, check the page count and catch duplicates before you export.</p></div>
+    <div><h3>Build a PDF from screenshots</h3><p>Mix full pages and selected areas. <a href="support.html#edit">Add a page without leaving the editor</a>, check the page count and catch duplicates before you export.</p></div>
     <div><h3>Share with your team</h3><p>Download a report, open a GitHub draft or <a href="support.html#jira">connect Jira Cloud</a> to create a ticket or comment on an issue with a screenshot.</p></div>
   </div>
   <p class="shortcut">Click the FullSnap Pro logo to <a href="support.html#dashboard">open Dashboard and history</a> in the extension.</p>
@@ -101,8 +113,8 @@
 </section>
 <dialog aria-label="FullSnap Pro demo">
   <form method="dialog"><strong>FullSnap Pro · 36 seconds</strong><button aria-label="Close video">×</button></form>
-  <video controls playsinline preload="none" src="assets/tour.mp4?v=0.4.7">
-    <track kind="captions" label="English" srclang="en" src="assets/tour.vtt?v=0.4.7">
+  <video controls playsinline preload="none" src="assets/tour.mp4?v=0.4.8">
+    <track kind="captions" label="English" srclang="en" src="assets/tour.vtt?v=0.4.8">
   </video>
 </dialog>
 </main>

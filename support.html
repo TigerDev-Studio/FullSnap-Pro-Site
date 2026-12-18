@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro help | TigerDev Studio</title>
-  <meta name="description" content="Learn how to edit annotations with Select, capture scrolling sidebars and full pages, combine PDF drafts, record a screen and back up to Google Drive.">
+  <meta name="description" content="Set up optional AI tools, review API calls, reopen editable screenshots, record a tab and restore Google Drive backups.">
   <meta property="og:title" content="FullSnap Pro help | TigerDev Studio">
-  <meta property="og:description" content="Learn how to edit annotations with Select, capture scrolling sidebars and full pages, combine PDF drafts, record a screen and back up to Google Drive.">
+  <meta property="og:description" content="Set up optional AI tools, review API calls, reopen editable screenshots, record a tab and restore Google Drive backups.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.7-2">
-  <script src="dashboard.js?v=0.4.7" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.8">
+  <script src="dashboard.js?v=0.4.8" defer></script>
   
 </head>
 <body>
@@ -38,9 +38,9 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.7 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.8 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. For a sidebar, choose Scroll box. Keep that tab active during capture.</aside>
-<nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#select">Select tool</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
 <h2 id="dashboard">Open your capture dashboard</h2>
 <p>Open FullSnap Pro from Chrome’s toolbar. Click the <strong>FullSnap Pro logo or name</strong> at the top left, or choose the <strong>Dashboard and history</strong> icon. Your saved captures open in a new tab.</p>
 <p>With the Dashboard update, the same logo shortcut works in the side panel, screenshot editor, PDF review and recorder. You can return to your open work without closing it.</p>
@@ -53,7 +53,27 @@
 <li>Change the color with the toolbar swatch or hex field. To change a text annotation, type in the selection panel. For blur, redaction and logos, you can move or delete the item.</li>
 <li>Click <strong>Delete</strong> or press <strong>Delete</strong> or <strong>Backspace</strong> to remove the selected item. Press <strong>Esc</strong> or click empty space to deselect.</li>
 </ol>
-<p><a href="./#select-demo">Try moving a marker</a> or see <a href="#editor">typing and undo shortcuts</a>. Selection works on annotations added in the open editor, including during continuous capture. Reopened images and PDF draft pages have earlier edits baked into the image. Check for exposed details after moving or deleting a redaction.</p>
+<p><a href="./#select-demo">Try moving a marker</a> or see <a href="#editor">typing and undo shortcuts</a>. Drag corner handles to resize. Select an arrow to drag either end or choose <strong>Reverse arrow</strong>. Watermark text and Add logo switch to Select automatically.</p>
+<p><strong>Reopening a saved image.</strong> New local history saves and PDF drafts keep editable layers. Crop and cover private details first, then add callouts. Saving merges everything through the last crop, redaction, blur or sensitive-line mask into the image. Later annotations remain editable. Older flattened images, downloads and Drive copies have no separate layers. Drag with Select on a flat image to copy a region into a movable layer. The original pixels stay in place.</p>
+<h2 id="ai">How do I choose an AI assistant?</h2>
+<p>Open <strong>Settings → AI setup</strong> from the toolbar popup, side panel, dashboard or editor. Automatic checks for local Gemini Nano image support. If unavailable, you can open Gemini on the web and paste only what you choose. Select Gemini Nano to see device support or download the model if offered.</p>
+<p><strong>Ask AI</strong> with Gemini Nano or <strong>Ask ChatGPT</strong> with Codex can summarize a screenshot, review layout and wording, flag possible privacy issues, compare a reference image or draft a bug report. Follow up in chat or stop a response. Review suggested changes and confirm the project and attachment before creating a Jira issue. Pixel comparison and manual Redact work independently of AI.</p>
+<ol>
+<li>For online tools choose ChatGPT (Codex), Gemini (Google Antigravity) or Claude (Claude Code). Choose <strong>Set up or run CLI</strong>, allow native messaging and keep the setup tab open. A website login alone cannot connect the command-line tool.</li>
+<li>If prompted, choose <strong>Install</strong>. Review the downloaded installer first. On Windows, open the .cmd file. On macOS or desktop Linux, install Node.js 22 or later, npm and curl, then run the command shown in setup. The companion registers for this extension ID.</li>
+<li>Sign in through the provider. Choose <strong>Refresh</strong> in Settings to see available account, plan and usage details. Claude links to its usage page. If a connected feature is missing, try <strong>Update companion</strong>. Online requests may use paid credits.</li>
+</ol>
+<p>To disconnect ChatGPT, choose <strong>Manage ChatGPT → Disconnect</strong>. To unregister the companion, close editors and run <code>node install.cjs --remove</code> from the <code>.fullsnap-pro/host</code> folder in your home directory. Local files and separate provider tools remain. Review <a href="privacy.html#ai">what each action shares</a>.</p>
+<h2 id="diagnostics">Why are the QA and text tools missing?</h2>
+<p>These actions require a verified, compatible ChatGPT, Gemini or Claude connection. <strong>QA · Page diagnostics</strong> sends the edited preview for visual review as soon as you open it. Check suggested issues and add selected findings to your notes. <strong>Extract text</strong> sends an edited preview for transcription. Redact private details before either action.</p>
+<p><strong>Find sensitive lines</strong> uses local English text recognition and sends masked patterns for review. Select the matches to cover. Check the full screenshot for missed details. Use opaque redaction for private information. You can still use Report tools offline.</p>
+<h2 id="network">How do I inspect API calls?</h2>
+<ol>
+<li>On the page you want to test, save unfinished work and close DevTools. Open <strong>Monitoring → Network API Analysis</strong>. Enter up to 25 path or URL rules, such as <code>/api/*</code>, or switch to regular expressions. Matching uses the origin and path.</li>
+<li>Choose <strong>Start analysis</strong>. Chrome shows a debugger notice and reloads the source page once. Choose <strong>Back to tab</strong> to reproduce an issue. Changing the page URL stops the session.</li>
+<li>Filter matching Fetch and XHR calls by URL, method, status or duration. Open a row to inspect its payload, response, selected headers or timing. Use <strong>AI review</strong> to preview the measurements before choosing Analyze with a connected provider.</li>
+<li>Choose <strong>Stop analysis</strong> to detach. You can filter the last 500 calls and view details for the newest 80. Export JSON saves filtered summaries. Check paths and copied details for private data. Clear or close the tab to discard results. <a href="privacy.html#network">Read about network data</a>.</li>
+</ol>
 <h2 id="scroll-box">How do I capture a scrolling sidebar?</h2>
 <p>Open the panel and expand any hidden rows first. For example, on YouTube, open the left menu and choose <strong>Show more</strong> if needed.</p>
 <ol>
@@ -92,7 +112,7 @@
 <p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.7 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.8 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>
@@ -108,15 +128,15 @@
 </ol>
 <p>In the editor, Single PDF and A4 PDF show a loading indicator while preparing the export. Your draft stays on this device after download. Use Clear draft before starting a fresh document. This leaves your downloaded files and history intact.</p>
 <h2 id="editor">How do I type on a screenshot?</h2>
-<p>Choose <strong>Text</strong> and click where you want to type. Press <strong>Shift + Enter</strong> for a new line, <strong>Enter</strong> to apply the text or <strong>Esc</strong> to cancel. Use the HEX field to enter a colour. Numbered markers automatically use black or white text for contrast.</p>
-<p>Use <strong>Ctrl + Z</strong> to undo and <strong>Ctrl + Shift + Z</strong> or <strong>Ctrl + Y</strong> to redo. On Mac, use Command in place of Ctrl. In Canvas &amp; branding, press Enter to apply the current setting.</p>
+<p>Choose <strong>Text</strong> and click where you want to type. Press <strong>Enter</strong> or <strong>Shift + Enter</strong> for a new line, <strong>Ctrl + Enter</strong> (Command + Enter on Mac) or click away to apply the text or <strong>Esc</strong> to cancel. Use the HEX field to enter a colour. Numbered markers automatically use black or white text for contrast.</p>
+<p>Use <strong>Ctrl + Z</strong> to undo and <strong>Ctrl + Shift + Z</strong> or <strong>Ctrl + Y</strong> to redo. On Mac, use Command in place of Ctrl. In Design, press Enter to apply the current setting.</p>
 <h2 id="edit">How do I edit a screenshot in Continuous capture?</h2>
 <p>Turn on <strong>Edit before adding</strong> in the side panel. Capture a full page or selected area and make your edits. Choose <strong>Add to PDF &amp; continue</strong>. The editor stays open and shows your updated page count. Adding the same image again shows its existing page number. Choose <strong>Back to page</strong> when you’re ready to capture the next page.</p>
 <p><strong>After adding a page</strong> — Open <strong>Review PDF</strong>. Choose <strong>Edit</strong> beside the screenshot or <strong>Edit screenshot</strong> in its preview. Choose <strong>Save changes</strong> to replace just that screenshot in its current position. Cancel keeps the previous image.</p>
-<p>Saved edits become part of the image. Keep a separate copy if you need the original. If the page changed in another tab, reopen it from the current draft before editing again. Download a fresh PDF to include your changes.</p>
+<p>The local draft keeps <a href="#select">editable annotations</a> where possible. Keep a separate copy if you need the original. If the page changed in another tab, reopen it from the current draft before editing again. Download a fresh PDF to include your changes.</p>
 <h2>Where is my screenshot?</h2><p>Captures normally open in an editor tab. Download a copy, export a PDF or choose Save to history before refreshing. Batch and watch captures are saved directly in Dashboard &amp; history. Choose Delete for an individual image or Clear history for all projects.</p>
 <h2>Why did capture fail?</h2><p>Use a standard web page. Browser settings, store pages and some protected content cannot be captured. Close DevTools before responsive capture. Use Scroll box for an inner scrolling area. If moving content or an infinite page breaks an image, try Viewport. Click the toolbar icon again after changing tabs.</p>
-<h2>How do I stop a watch?</h2><p>Open QA &amp; monitoring and choose Stop watching. Clocks, video and scrolling can trigger captures. Clear old images in the dashboard.</p>
+<h2>How do I stop a watch?</h2><p>Open Monitoring and choose Stop watching. Clocks, video and scrolling can trigger captures. Clear old images in the dashboard.</p>
 <h2 id="record">How do I record only part of my tab?</h2>
 <p>On an ordinary web page, choose <strong>Record video</strong>. Drag the panel by its header. Choose <strong>Area</strong>, draw a rectangle and check the outline. Press Esc to cancel a selection. Resizing the viewport or leaving the page can stop area recording.</p>
 <p>Choose <strong>This tab</strong> for the entire tab. For <strong>Window / screen</strong>, start recording and use the small controls to open Chrome’s sharing dialog. Minimize the controls when sharing your whole desktop.</p>
