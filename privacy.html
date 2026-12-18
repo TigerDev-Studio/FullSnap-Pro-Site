@@ -11,8 +11,8 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/privacy.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/privacy.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.9">
-  <script src="dashboard.js?v=0.4.9" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.10">
+  <script src="dashboard.js?v=0.4.10" defer></script>
   
 </head>
 <body>
@@ -38,11 +38,12 @@
 </header>
 <main class="article">
 <h1>Privacy policy</h1>
-<small>TigerDev Studio · 18 December 2026 · FullSnap Pro 0.4.9 for Chrome</small>
+<small>TigerDev Studio · 18 December 2026 · FullSnap Pro 0.4.10 for Chrome</small>
 <aside>FullSnap Pro captures and edits visual material on your device. You can use the core tools without an account. TigerDev Studio does not receive your captures through an analytics or storage service. Data leaves your device when you use <a href="#backups">Google Drive</a>, GitHub, Jira or <a href="#ai">online AI tools</a> as described below. Google Drive backup and workspace saving start turned off. New recordings save automatically in Chrome. A <a href="#workspace">workspace folder</a> can also sync through a service you use on your computer.</aside>
 <h2>What the extension handles</h2>
 <ul>
 <li><strong>Captures and reports.</strong> When you request a capture, FullSnap Pro can read page pixels, the page origin and path, hostname, browser information, viewport dimensions and up to 2,000 page links. Element capture can include computed styles. Links can contain private identifiers or query strings.</li>
+<li id="overlays"><strong>Scrolling screenshots.</strong> FullSnap checks page layout on your device and temporarily changes styles to keep sticky headings and floating controls from repeating. It can hide a popup and its backdrop during capture without clicking buttons, submitting forms or choosing consent options. It restores the styles afterward. Review the image before sharing because it may show content that was behind the popup.</li>
 <li><strong>Visual content.</strong> Screenshots, imported images, annotations, QR results, colour samples and pixel comparisons are processed locally. Online text extraction and visual reviews send an edited preview to the selected provider. Content you capture may include names, messages, credentials, location, medical or payment details. Review the entire image and report before exporting. Automatic detection may miss private text.</li>
 <li><strong>Recording.</strong> When you start a tab or area recording, FullSnap Pro uses Chrome’s tabCapture permission to receive a video stream of the current tab. Area mode crops each frame locally before encoding it. If you enable tab audio, it includes sound from the entire tab, even in area mode. You can also choose a source through Chrome’s sharing dialog. If you enable them and grant access, the recorder can include shared audio, microphone audio and webcam video. Optional cursor effects and drawing use pointer movements, clicks and drawing shortcuts on the originating page. These effects may be visible in the recording. The extension does not create a separate typing or click history.</li>
 <li><strong>Batch capture.</strong> When requested, FullSnap checks the selected tabs or captures several viewport sizes. It saves the resulting images and labels to local history. Scheduled screenshots were removed in version 0.4.8.</li>

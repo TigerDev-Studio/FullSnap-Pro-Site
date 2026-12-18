@@ -11,8 +11,8 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.9">
-  <script src="dashboard.js?v=0.4.9" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.10">
+  <script src="dashboard.js?v=0.4.10" defer></script>
   
 </head>
 <body>
@@ -38,7 +38,7 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.9 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.10 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. For a sidebar, choose Scroll box. Keep that tab active during capture.</aside>
 <nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#videos">Videos</a><a href="#workspace">Workspace folder</a><a href="#save">Save changes</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
 <h2 id="dashboard">Open your capture dashboard</h2>
@@ -85,14 +85,17 @@
 <li>Filter matching Fetch and XHR calls by URL, method, status or duration. Open a row to inspect its payload, response, selected headers or timing. Use <strong>AI review</strong> to preview the measurements before choosing Analyze with a connected provider.</li>
 <li>Choose <strong>Stop analysis</strong> to detach. You can filter the last 500 calls and view details for the newest 80. Export JSON saves filtered summaries. Check paths and copied details for private data. Clear or close the tab to discard results. <a href="privacy.html#network">Read about network data</a>.</li>
 </ol>
-<h2 id="scroll-box">How do I capture a scrolling sidebar?</h2>
+<h2 id="scroll-box">How do I capture a scrolling board or sidebar?</h2>
 <p>Open the panel and expand any hidden rows first. For example, on YouTube, open the left menu and choose <strong>Show more</strong> if needed.</p>
 <ol>
 <li>Choose <strong>Scroll box</strong> and hover over a row or icon until the whole panel is outlined.</li>
 <li>Click inside the outline. If you miss the panel, move over the list and try again. Press <strong>Esc</strong> to cancel.</li>
 <li>Keep the panel visible while FullSnap scrolls and stitches the image. It restores the scroll position when it finishes.</li>
 </ol>
+<p>On a wide board, select the panel that scrolls in both directions. Scroll Box keeps cards in place and temporarily moves sticky headings back to their original rows. It hides overlapping controls from outside the panel, such as a floating minimap. If the site only loads rows as you scroll, check the first and last rows in the editor.</p>
 <h2 id="full-page">What if the page moves during capture?</h2>
+<p>Wait for the page to load. If you see a newsletter or catalog popup, close it before choosing <strong>Full Page</strong>. Make sure you can scroll, then keep the tab active. FullSnap waits briefly for visible images and tries to keep pinned navigation at the top of the screenshot.</p>
+<p>If a dialog appears during capture, FullSnap can <a href="privacy.html#overlays">temporarily hide it</a>. Some dialogs block scrolling even when hidden. If the footer is missing, close the dialog and retry after the page settles.</p>
 <p><strong>Full page</strong> checks the scroll position as it captures. If scrolling stalls or the page changes size, FullSnap can retry once using Chrome’s built-in screenshot feature. Chrome may briefly show a debugging notice. This also applies to full pages in Continuous capture.</p>
 <p>Keep the tab active. For an independently scrolling list, use <a href="#scroll-box">Scroll box</a>. For endless feeds or rapidly changing content, capture a viewport or selected area.</p>
 <h2 id="backup">How do I back up to my Google Drive?</h2>
@@ -123,7 +126,7 @@
 <p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.9 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.10 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>
