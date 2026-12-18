@@ -213,3 +213,12 @@ video { display: block; width: 100%; max-height: 76vh; aspect-ratio: 16/9; }
   #updates .grid > :last-child { grid-column: 1 / -1; }
 }
 
+
+dialog form { gap: 10px; }
+dialog form button { flex: none; }
+#chapter { margin-left: auto; padding: 8px 10px; cursor: pointer; min-height: 38px; color: white; background: #302d50; border: 1px solid #746ea3; border-radius: 8px; font: 550 14px system-ui; }
+@media (max-width: 545px) {
+  dialog form { padding: 5px 6px 5px 12px; gap: 3px; }
+  dialog form strong { font-size: 12px; line-height: 1.35; }
+  #chapter { padding-inline: 4px; font-size: 12px; max-width: 52vw; }
+}

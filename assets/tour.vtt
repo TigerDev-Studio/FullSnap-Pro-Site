@@ -1,43 +1,108 @@
 WEBVTT
 
 1
-00:00:00.320 --> 00:00:02.755
-In FullSnap Pro, choose Viewport.
+00:00:00.120 --> 00:00:03.313
+In FullSnap Pro, draw an arrow and add a
+number.
 
 2
-00:00:02.890 --> 00:00:05.419
-Mark a detail with an arrow and a number.
+00:00:03.313 --> 00:00:06.027
+Select the arrow to change its
+direction.
 
 3
-00:00:05.640 --> 00:00:10.160
-Choose Save changes to keep your screenshot,
-or Cancel to discard your edits.
+00:00:06.120 --> 00:00:09.331
+Open Images to find a screenshot by
+project.
 
 4
-00:00:10.230 --> 00:00:14.287
-In Images, reopen a screenshot to edit it or
-save a copy.
+00:00:09.331 --> 00:00:11.814
+Reopen it to edit, or save a copy.
 
 5
-00:00:14.400 --> 00:00:17.633
-To record, select an area and choose your
-audio.
+00:00:12.120 --> 00:00:15.413
+Stop recording and the original appears
+in Videos.
 
 6
-00:00:18.100 --> 00:00:22.818
-When you stop, the original appears in
-Videos. Open it to trim a copy.
+00:00:15.413 --> 00:00:18.040
+Play it here, or open it to trim a clip.
 
 7
-00:00:23.190 --> 00:00:25.839
-In Settings, choose Manage workspace.
+00:00:18.120 --> 00:00:21.840
+In Workspace, choose Documents or
+another private folder.
 
 8
-00:00:25.960 --> 00:00:30.860
-Pick Documents or another private folder.
+00:00:21.840 --> 00:00:24.006
 Allow Chrome to save files there.
 
 9
-00:00:30.930 --> 00:00:35.940
-FullSnap Pro creates folders for images,
-videos, and PDF drafts.
+00:00:24.120 --> 00:00:26.511
+Capture a full page, select an area,
+
+10
+00:00:26.511 --> 00:00:29.643
+or choose Scroll box for a list inside
+the page.
+
+11
+00:00:30.120 --> 00:00:35.195
+To record a demo, frame the area and
+choose your audio. Then start recording.
+
+12
+00:00:36.120 --> 00:00:38.199
+Combine screenshots in a PDF.
+
+13
+00:00:38.199 --> 00:00:42.040
+Reorder the pages or edit a capture
+before downloading.
+
+14
+00:00:42.120 --> 00:00:44.700
+Compare two screenshots of the same
+size.
+
+15
+00:00:44.700 --> 00:00:48.040
+The pink highlight shows exactly which
+pixels changed.
+
+16
+00:00:48.120 --> 00:00:51.986
+In Network, filter requests by path and
+check for errors.
+
+17
+00:00:51.986 --> 00:00:54.040
+Here, one of six calls failed.
+
+18
+00:00:54.120 --> 00:00:57.663
+Open a request and choose Response to
+read the returned data.
+
+19
+00:00:57.663 --> 00:01:00.040
+Check for private details before
+copying.
+
+20
+00:01:00.120 --> 00:01:02.241
+In AI setup, choose a provider.
+
+21
+00:01:02.241 --> 00:01:06.040
+Use the setup button to connect a
+supported desktop tool.
+
+22
+00:01:06.120 --> 00:01:09.408
+Connect Google Drive to back up selected
+screenshots
+
+23
+00:01:09.408 --> 00:01:11.930
+and PDF drafts, or download a local zip.

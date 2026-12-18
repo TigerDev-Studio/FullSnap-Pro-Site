@@ -14,6 +14,23 @@ for (const link of links) {
 const dialog = document.querySelector('dialog');
 const video = dialog.querySelector('video');
 if (dialog.showModal && video.canPlayType('video/mp4')) {
+  const chapter = document.querySelector('#chapter');
+  const secondsPerFeature = 6;
+  links.forEach((link, i) => {
+    const start = i * secondsPerFeature;
+    const label = Math.floor(start / 60) + ':' + String(start % 60).padStart(2, '0');
+    chapter.add(new Option(label + ' · ' + link.textContent.trim(), String(start)));
+  });
+  chapter.hidden = false;
+  chapter.addEventListener('change', () => {
+    video.currentTime = Number(chapter.value);
+    video.focus({preventScroll:true});
+    video.play().catch(() => {});
+  });
+  video.addEventListener('timeupdate', () => {
+    if (document.activeElement === chapter) return;
+    chapter.selectedIndex = Math.min(links.length - 1, Math.floor(video.currentTime / secondsPerFeature));
+  });
   document.querySelector('.demo').addEventListener('click', event => {
     event.preventDefault();
     dialog.showModal();
