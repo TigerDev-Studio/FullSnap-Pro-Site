@@ -11,8 +11,8 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.8">
-  <script src="dashboard.js?v=0.4.8" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.4.9">
+  <script src="dashboard.js?v=0.4.9" defer></script>
   
 </head>
 <body>
@@ -38,14 +38,25 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.8 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.4.9 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. For a sidebar, choose Scroll box. Keep that tab active during capture.</aside>
-<nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#videos">Videos</a><a href="#workspace">Workspace folder</a><a href="#save">Save changes</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
 <h2 id="dashboard">Open your capture dashboard</h2>
-<p>Open FullSnap Pro from Chrome’s toolbar. Click the <strong>FullSnap Pro logo or name</strong> at the top left, or choose the <strong>Dashboard and history</strong> icon. Your saved captures open in a new tab.</p>
-<p>With the Dashboard update, the same logo shortcut works in the side panel, screenshot editor, PDF review and recorder. You can return to your open work without closing it.</p>
+<p>Open FullSnap Pro from Chrome’s toolbar. Click the <strong>FullSnap Pro logo or name</strong> at the top left, or choose the <strong>Dashboard and history</strong> icon. Switch between <strong>Images</strong> and <strong>Videos</strong> to see saved items and their counts.</p>
+<p>The same logo shortcut works in the side panel, screenshot editor, PDF review and recorder. If the dashboard is already open, FullSnap Pro brings its tab and window forward. It also reuses Review PDF, workspace settings and the same saved image or video. New captures open separately so you can finish each edit.</p>
 <p><strong>Did the website logo bring you here?</strong> The website can open Dashboard directly when a compatible Chrome Web Store installation is enabled in this profile. If you use an older or unpacked version, open Dashboard from the extension instead. Your screenshots stay in the extension.</p>
 <p><a href="./">Back to the FullSnap Pro homepage</a></p>
+<h2 id="workspace">How do I save captures to a folder?</h2>
+<ol>
+<li>Open <strong>Settings → Manage workspace → Choose folder</strong> in desktop Chrome on Windows, macOS or Linux.</li>
+<li>Chrome starts in Documents where available. Select Documents or another private folder and allow editing. FullSnap Pro creates a <strong>FullSnap Pro</strong> subfolder, or reuses it if you select it directly.</li>
+<li>Save a screenshot or stop recording. Check <strong>Images</strong> for PNG files and <strong>Videos</strong> for original WebM or MP4 files. <strong>PDF Draft</strong> holds page images and <code>page-order.json</code>. Use Review PDF to export a finished PDF.</li>
+<li>Choose <strong>Copy all saved data to folder</strong> to include earlier captures or retry missed files. Files with matching IDs are updated. If Chrome asks again, choose <strong>Reconnect</strong> and allow access first.</li>
+</ol>
+<p>Chrome keeps the working copies and editable layers. Regular downloads still use your browser settings. <strong>Change folder</strong> directs future saves elsewhere. <strong>Disconnect</strong> stops file saving. Neither action deletes old copies. Delete unwanted files separately, including those in any shared or synced location. <a href="privacy.html#workspace">Review folder privacy</a>.</p>
+<h2 id="save">Save or cancel a screenshot edit</h2>
+<p>Choose <strong>Save changes</strong> after a full page, viewport, selected area or other screenshot. The dashboard opens on Images in your last project, or General. Reopening a saved image and saving again updates it in place. Choose <strong>Save a copy</strong> to keep both versions. <strong>Cancel</strong> lets you leave without saving. Confirm if asked to discard edits.</p>
+<p>For continuous capture, use <a href="#edit">Add to PDF &amp; continue</a> for a new page. Saving changes to a draft page updates that page in place.</p>
 <h2 id="select">How do I move or delete one annotation?</h2>
 <ol>
 <li>Choose <strong>Select</strong> at the top of the left toolbar or press <strong>V</strong>. Click a number, text, arrow, pen stroke or shape to see its outline.</li>
@@ -112,7 +123,7 @@
 <p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.8 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.9 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>
@@ -134,16 +145,18 @@
 <p>Turn on <strong>Edit before adding</strong> in the side panel. Capture a full page or selected area and make your edits. Choose <strong>Add to PDF &amp; continue</strong>. The editor stays open and shows your updated page count. Adding the same image again shows its existing page number. Choose <strong>Back to page</strong> when you’re ready to capture the next page.</p>
 <p><strong>After adding a page</strong> — Open <strong>Review PDF</strong>. Choose <strong>Edit</strong> beside the screenshot or <strong>Edit screenshot</strong> in its preview. Choose <strong>Save changes</strong> to replace just that screenshot in its current position. Cancel keeps the previous image.</p>
 <p>The local draft keeps <a href="#select">editable annotations</a> where possible. Keep a separate copy if you need the original. If the page changed in another tab, reopen it from the current draft before editing again. Download a fresh PDF to include your changes.</p>
-<h2>Where is my screenshot?</h2><p>Captures normally open in an editor tab. Download a copy, export a PDF or choose Save to history before refreshing. Batch captures are saved directly in Dashboard &amp; history. Choose Delete for an individual image or Clear history for all projects.</p>
+<h2>Where is my screenshot?</h2><p>Captures normally open in an editor tab. Download a copy, export a PDF or choose Save changes before refreshing. Batch captures are saved directly in Dashboard &amp; history. Choose Delete for an individual image or Clear images for all projects.</p>
 <h2>Why did capture fail?</h2><p>Use a standard web page. Browser settings, store pages and some protected content cannot be captured. Close DevTools before responsive capture. Use Scroll box for an inner scrolling area. If moving content or an infinite page breaks an image, try Viewport. Click the toolbar icon again after changing tabs.</p>
-<h2>Where did scheduled screenshots go?</h2><p>Version 0.4.8 removes scheduled screenshots and clears the previous schedule on upgrade. Saved screenshots remain in Dashboard and history. To check changes, take two captures of the same size and use Compare. <a href="#network">Monitoring</a> now lets you inspect API calls on demand.</p>
+<h2>Where did scheduled screenshots go?</h2><p>Version 0.4.8 removed scheduled screenshots and cleared the previous schedule on upgrade. Saved screenshots remain in Dashboard and history. To check changes, take two captures of the same size and use Compare. <a href="#network">Monitoring</a> now lets you inspect API calls on demand.</p>
 <h2 id="record">How do I record only part of my tab?</h2>
 <p>On an ordinary web page, choose <strong>Record video</strong>. Drag the panel by its header. Choose <strong>Area</strong>, draw a rectangle and check the outline. Press Esc to cancel a selection. Resizing the viewport or leaving the page can stop area recording.</p>
 <p>Choose <strong>This tab</strong> for the entire tab. For <strong>Window / screen</strong>, start recording and use the small controls to open Chrome’s sharing dialog. Minimize the controls when sharing your whole desktop.</p>
 <h2>Can I record audio or add my camera?</h2>
 <p>Before starting, choose audio, volume, microphone or face camera and approve Chrome’s prompts. Tab audio covers the whole tab even when recording a small area. Shared audio depends on Chrome, the source and your operating system. For cursor effects, hold Alt and drag to draw. Alt+C clears drawings.</p>
-<h2>Where do I preview my video?</h2>
-<p>Keep the small controls open. Choose <strong>Stop</strong> or press <strong>Alt+Shift+X</strong> to open the preview in a new tab. Download a trimmed copy or choose <strong>Save to Drive</strong> for the original recording before closing the preview. Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance.</p>
+<h2 id="videos">Where do I preview my video?</h2>
+<p>Keep the small controls open. Choose <strong>Stop</strong> or press <strong>Alt+Shift+X</strong>. The original saves automatically to <strong>Capture dashboard → Videos</strong> on this device. If a warning says the recording could not be saved, download it before closing the preview.</p>
+<p>Play a recording in the dashboard or choose <strong>Open</strong> to trim a copy, export a silent GIF of up to 30 seconds or save the original to Drive. Choose <strong>Download</strong> for the original or <strong>Delete</strong> to remove the browser copy. Clear images leaves recordings in place. Earlier files downloaded outside Chrome do not appear automatically.</p>
+<p>Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance. Keep a separate copy of important videos, since clearing extension data or uninstalling can remove them. <a href="privacy.html#videos">Read about recording storage</a>.</p>
 <h2 id="jira">How do I connect Jira Cloud?</h2>
 <p>In the editor, choose <strong>Send to Jira</strong>, paste a Jira Cloud site or issue link and choose <strong>Connect Jira</strong>. Allow access to that site. If needed, sign in on Jira using your usual account or company SSO. Keep the Jira tab open in the same Chrome window and reconnect from the editor.</p>
 <p>Check the site and account. Choose <strong>Create ticket</strong> or <strong>Existing issue</strong>, review the image and confirm. If your organization restricts access, use <strong>Copy &amp; open Jira</strong> and paste the screenshot yourself.</p>
@@ -158,3 +171,4 @@
 </footer>
 </body>
 </html>
+
