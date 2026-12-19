@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.5.3">
+  <link rel="stylesheet" href="site.css?v=0.5.3-ui">
   <script src="dashboard.js?v=0.4.10" defer></script>
   <script src="tour.js?v=0.4.10-all12" defer></script>
 </head>
@@ -21,6 +21,7 @@
   <div class="bar">
     <a class="brand" href="support.html#dashboard" title="Open Dashboard and history" aria-label="FullSnap Pro — Open Dashboard and history"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
     <nav aria-label="Main">
+      <a href="#updates">What’s new</a>
       <a href="#features">Features</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html">Support</a>
@@ -42,7 +43,7 @@
 
 <section class="hero">
   <div class="intro">
-    <a class="version" href="#updates">New in 0.5.3 · Load steps and an easier Jira connection <span aria-hidden="true">→</span></a>
+    <a class="version" href="#updates"><b>New</b> 0.5.3 · Load steps and an easier Jira connection <span aria-hidden="true">→</span></a>
     <h1>Capture the <em>whole page.</em></h1>
     <p>Mark up a screenshot or record a walkthrough. Find both in your capture dashboard and save copies to a folder you choose.</p>
   </div>
@@ -79,10 +80,10 @@
 <section id="releases" aria-labelledby="releases-title">
   <h2 id="releases-title">Recent releases</h2>
   <div class="grid">
-    <div><h3>0.5.2 · 19 December 2026</h3><p>Connect GitHub with a one-time code. Include Inspector results such as links, palette, QR code and AI findings in Jira or GitHub tickets with one switch. <strong>Save clean copy</strong> saves a screenshot without circles, arrows or text. Switch Google Drive between your Google accounts, and see each account’s own backups. Steps to reproduce fill from a Bug replay or step guide, and Jira gets the full report. A clearer Bug replay window, a wider Settings window and two-line Image tools menus.</p></div>
-    <div><h3>0.5.1 · 19 December 2026</h3><p>QA and report tools in one panel with Report, Inspect and Share tabs. Send to Jira and Send to GitHub in a full-page tab with project, issue type, priority and assignee, plus Markdown descriptions. One <strong>Save to Drive</strong> or <strong>Share link</strong> button on every screen. Window + DevTools captures the browser with DevTools open after a short countdown. FullSnap Pro’s own popups replace browser dialogs. Step guide and Bug replay controls stay on the page, and Dashboard gains tabs for them.</p></div>
-    <div><h3>0.5.0 · 18 December 2026</h3><p><strong>Bug replay</strong> keeps the last 30 seconds of a tab with masked console errors, failed calls and click steps, saved only when you choose. Share screenshots and videos from your own Google Drive with private or public links. Make a <strong>step guide</strong> from your clicks, run a <strong>visual check</strong> against a saved baseline, and read Tamil and Hindi text with OCR. Edit with a prompt, write an AI bug ticket and use the redesigned recorder with countdown and trim.</p></div>
-    <div><h3>0.4.10 · 18 December 2026</h3><p>Full Page keeps pinned headers at the top and waits briefly for delayed images. Scroll Box hides floating controls. Dashboard, PDF review and workspace settings reuse an open tab.</p></div>
+    <div><h3>0.5.2 <small class="date">19 December 2026</small></h3><p>Connect GitHub with a one-time code. Include Inspector results such as links, palette, QR code and AI findings in Jira or GitHub tickets with one switch. <strong>Save clean copy</strong> saves a screenshot without circles, arrows or text. Switch Google Drive between your Google accounts, and see each account’s own backups. Steps to reproduce fill from a Bug replay or step guide, and Jira gets the full report. A clearer Bug replay window, a wider Settings window and two-line Image tools menus.</p></div>
+    <div><h3>0.5.1 <small class="date">19 December 2026</small></h3><p>QA and report tools in one panel with Report, Inspect and Share tabs. Send to Jira and Send to GitHub in a full-page tab with project, issue type, priority and assignee, plus Markdown descriptions. One <strong>Save to Drive</strong> or <strong>Share link</strong> button on every screen. Window + DevTools captures the browser with DevTools open after a short countdown. FullSnap Pro’s own popups replace browser dialogs. Step guide and Bug replay controls stay on the page, and Dashboard gains tabs for them.</p></div>
+    <div><h3>0.5.0 <small class="date">18 December 2026</small></h3><p><strong>Bug replay</strong> keeps the last 30 seconds of a tab with masked console errors, failed calls and click steps, saved only when you choose. Share screenshots and videos from your own Google Drive with private or public links. Make a <strong>step guide</strong> from your clicks, run a <strong>visual check</strong> against a saved baseline, and read Tamil and Hindi text with OCR. Edit with a prompt, write an AI bug ticket and use the redesigned recorder with countdown and trim.</p></div>
+    <div><h3>0.4.10 <small class="date">18 December 2026</small></h3><p>Full Page keeps pinned headers at the top and waits briefly for delayed images. Scroll Box hides floating controls. Dashboard, PDF review and workspace settings reuse an open tab.</p></div>
   </div>
 </section>
 
@@ -123,9 +124,13 @@
     <div><h3>Record a selected area</h3><p>Drag the recorder into place. Choose a tab, area, window or screen. Set the volume, microphone and face camera, then stop to preview and trim.</p></div>
     <div><h3>Back up to Google Drive</h3><p>Save new and changed images in one private folder. <a href="support.html#restore">Restore everything or select individual captures</a> by label or project. You can also save a named ZIP.</p></div>
     <div><h3>Build a PDF from screenshots</h3><p>Mix full pages and selected areas. <a href="support.html#edit">Add a page without leaving the editor</a>, check the page count and catch duplicates before you export.</p></div>
-    <div><h3>Share with your team</h3><p>Download a report, open a GitHub draft or <a href="support.html#jira">connect Jira Cloud</a> to create a ticket or comment on an issue with a screenshot.</p></div>
+    <div><h3>Share with your team</h3><p>Send the report to Jira or GitHub with the edited screenshot, steps, expected and actual result. <a href="support.html#jira">Connect Jira Cloud</a> or GitHub once, and manage both in Settings.</p></div>
     <div><h3>Keep editing saved captures</h3><p>Reopen a local screenshot or PDF draft. Resize a logo, edit a watermark or reverse an arrow. <a href="support.html#select">See which edits stay editable</a> after a crop or redaction.</p></div>
     <div><h3>Check a failing API call</h3><p>Open <a href="support.html#network">Network API Analysis</a> in Monitoring. Match paths with wildcards or regular expressions, inspect payloads and response times, then export a filtered JSON summary.</p></div>
+    <div><h3>Save the last 30 seconds of a bug</h3><p><strong>Bug replay</strong> keeps a rolling video of the tab with masked console errors, failed calls and your clicks. Nothing is saved until you choose Save last 30 s. Send it to Jira with the steps already written.</p></div>
+    <div><h3>Turn clicks into a step guide</h3><p>Each click becomes a numbered screenshot with a caption you can edit. Export the guide as a PDF, or load its steps into a bug report.</p></div>
+    <div><h3>Share from your own Google Drive</h3><p>Upload a screenshot, recording or Bug replay and copy a link. Keep it private to the people you add, or make it public. Switch between your Google accounts in Settings.</p></div>
+    <div><h3>Check a page for visual changes</h3><p>Save a baseline for the devices you choose, then compare later. Changed areas are outlined in red, and you can accept the new look as the baseline.</p></div>
     <div><h3>Review a screenshot with AI</h3><p>Ask for a summary, compare a reference or draft a Jira report. Use Gemini Nano on supported devices or <a href="support.html#ai">connect ChatGPT</a> for chat. Settings shows available account and usage details.</p></div>
   </div>
   <p class="shortcut">Connect ChatGPT, Gemini or Claude for <a href="support.html#diagnostics">page diagnostics, text extraction and sensitive-line checks</a>. You can also review API measurements. <a href="privacy.html#ai">See what each tool sends</a>.</p>
