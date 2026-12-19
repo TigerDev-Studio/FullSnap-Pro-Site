@@ -12,7 +12,7 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.10-all12">
+  <link rel="stylesheet" href="site.css?v=0.5.3">
   <script src="dashboard.js?v=0.4.10" defer></script>
   <script src="tour.js?v=0.4.10-all12" defer></script>
 </head>
@@ -42,7 +42,7 @@
 
 <section class="hero">
   <div class="intro">
-    <a class="version" href="#updates">New in 0.4.10 · Cleaner scrolling screenshots <span aria-hidden="true">→</span></a>
+    <a class="version" href="#updates">New in 0.5.3 · Load steps and an easier Jira connection <span aria-hidden="true">→</span></a>
     <h1>Capture the <em>whole page.</em></h1>
     <p>Mark up a screenshot or record a walkthrough. Find both in your capture dashboard and save copies to a folder you choose.</p>
   </div>
@@ -67,15 +67,23 @@
   </div>
 </section>
 <section id="updates" aria-labelledby="update-title">
-  <h2 id="update-title">What’s new in 0.4.10</h2>
+  <h2 id="update-title">What’s new in 0.5.3</h2>
   <div class="grid">
-    <div><h3>Keep the header at the top</h3><p>On long pages, <a href="support.html#full-page">Full Page</a> now recognizes more navigation bars that stay pinned as you scroll. They appear once, at the top of the screenshot.</p></div>
-    <div><h3>Capture the board without the clutter</h3><p><a href="support.html#scroll-box">Scroll Box</a> keeps cards in place and hides floating controls that overlap the panel, even on boards that scroll in both directions.</p></div>
-    <div><h3>Give images time to load</h3><p>Full Page waits briefly for delayed content and visible images. It can also hide a <a href="privacy.html#overlays">popup that appears mid-capture</a> without clicking it.</p></div>
+    <div><h3>Load steps from any Bug replay</h3><p>In QA and report tools, <strong>Load steps</strong> lists every Bug replay and step guide saved on your device. Pick one to fill Steps to reproduce. Screenshots you save keep their page, so steps also fill in when you reopen them from Dashboard.</p></div>
+    <div><h3>Connect Jira once</h3><p>Send to Jira finds your signed-in Jira tab in any Chrome window, or opens your site in the background. It waits while Jira finishes signing in and tells you exactly what is missing. <a href="support.html#jira">Learn how Jira works</a>.</p></div>
+    <div><h3>A cleaner ticket page</h3><p>Send to Jira and Send to GitHub open as a page with <strong>Back to screenshot</strong>. Your connected Jira site and GitHub account now live in Settings, each with Disconnect. Every other popup opens in the middle of the screen.</p></div>
   </div>
-  <p class="shortcut">Read the <a href="support.html#full-page">capture tips</a> for pages with popups and sticky menus.</p>
-  <p class="shortcut">Already have the <a href="support.html#dashboard">dashboard</a> open? FullSnap Pro takes you back to that tab. It also reuses PDF review, workspace settings and the same saved image or video.</p>
-  <p class="shortcut"><a href="privacy.html#workspace">Learn which files stay on disk when you delete a capture</a>.</p>
+  <p class="shortcut">On a saved Bug replay, <strong>What went wrong?</strong> is as wide as the video and starts with the replay’s steps, followed by Expected and Actual.</p>
+</section>
+
+<section id="releases" aria-labelledby="releases-title">
+  <h2 id="releases-title">Recent releases</h2>
+  <div class="grid">
+    <div><h3>0.5.2 · 19 December 2026</h3><p>Connect GitHub with a one-time code. Include Inspector results such as links, palette, QR code and AI findings in Jira or GitHub tickets with one switch. <strong>Save clean copy</strong> saves a screenshot without circles, arrows or text. Switch Google Drive between your Google accounts, and see each account’s own backups. Steps to reproduce fill from a Bug replay or step guide, and Jira gets the full report. A clearer Bug replay window, a wider Settings window and two-line Image tools menus.</p></div>
+    <div><h3>0.5.1 · 19 December 2026</h3><p>QA and report tools in one panel with Report, Inspect and Share tabs. Send to Jira and Send to GitHub in a full-page tab with project, issue type, priority and assignee, plus Markdown descriptions. One <strong>Save to Drive</strong> or <strong>Share link</strong> button on every screen. Window + DevTools captures the browser with DevTools open after a short countdown. FullSnap Pro’s own popups replace browser dialogs. Step guide and Bug replay controls stay on the page, and Dashboard gains tabs for them.</p></div>
+    <div><h3>0.5.0 · 18 December 2026</h3><p><strong>Bug replay</strong> keeps the last 30 seconds of a tab with masked console errors, failed calls and click steps, saved only when you choose. Share screenshots and videos from your own Google Drive with private or public links. Make a <strong>step guide</strong> from your clicks, run a <strong>visual check</strong> against a saved baseline, and read Tamil and Hindi text with OCR. Edit with a prompt, write an AI bug ticket and use the redesigned recorder with countdown and trim.</p></div>
+    <div><h3>0.4.10 · 18 December 2026</h3><p>Full Page keeps pinned headers at the top and waits briefly for delayed images. Scroll Box hides floating controls. Dashboard, PDF review and workspace settings reuse an open tab.</p></div>
+  </div>
 </section>
 
 <section id="select-demo" aria-labelledby="select-title">
