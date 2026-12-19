@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>FullSnap Pro help | TigerDev Studio</title>
-  <meta name="description" content="Set up optional AI tools, review API calls, reopen editable screenshots, record a tab and restore Google Drive backups.">
+  <meta name="description" content="Record a Bug replay, make a step guide, send tickets to Jira or GitHub, share from Google Drive, set up optional AI tools and restore backups.">
   <meta property="og:title" content="FullSnap Pro help | TigerDev Studio">
-  <meta property="og:description" content="Set up optional AI tools, review API calls, reopen editable screenshots, record a tab and restore Google Drive backups.">
+  <meta property="og:description" content="Record a Bug replay, make a step guide, send tickets to Jira or GitHub, share from Google Drive, set up optional AI tools and restore backups.">
   <meta property="og:image" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/assets/01-editor.webp">
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/support.html">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.4.10">
-  <script src="dashboard.js?v=0.4.10" defer></script>
+  <link rel="stylesheet" href="site.css?v=0.5.3-ui">
+  <script src="dashboard.js?v=0.5.3" defer></script>
   
 </head>
 <body>
@@ -20,6 +20,7 @@
   <div class="bar">
     <a class="brand" href="support.html#dashboard" title="Open Dashboard and history" aria-label="FullSnap Pro — Open Dashboard and history"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
     <nav aria-label="Main">
+      <a href="./#updates">What's new</a>
       <a href="./#features">Features</a>
       <a href="privacy.html">Privacy</a>
       <a href="support.html" aria-current="page">Support</a>
@@ -38,9 +39,19 @@
 </header>
 <main class="article">
 <h1>FullSnap Pro help</h1>
-<small>TigerDev Studio · FullSnap Pro 0.4.10 for Chrome</small>
+<small>TigerDev Studio · FullSnap Pro 0.5.3 for Chrome</small>
 <aside>Open a web page, click FullSnap Pro in Chrome’s toolbar and choose Full page, Viewport, Select area or Element + CSS. For a sidebar, choose Scroll box. Keep that tab active during capture.</aside>
-<nav class="topics" aria-label="Help topics"><a href="#dashboard">Dashboard</a><a href="#videos">Videos</a><a href="#workspace">Workspace folder</a><a href="#save">Save changes</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a><a href="#jira">Jira</a></nav>
+<nav class="topics" aria-label="Help topics"><a href="#bug-replay">Bug replay</a><a href="#step-guide">Step guide</a><a href="#steps">Steps to reproduce</a><a href="#jira">Jira</a><a href="#github">GitHub</a><a href="#share-link">Share link</a><a href="#visual-check">Visual check</a><a href="#dashboard">Dashboard</a><a href="#videos">Videos</a><a href="#workspace">Workspace folder</a><a href="#save">Save changes</a><a href="#select">Select tool</a><a href="#ai">AI setup</a><a href="#diagnostics">Page diagnostics</a><a href="#network">Network API Analysis</a><a href="#scroll-box">Scroll box</a><a href="#full-page">Full page</a><a href="#backup">Google Drive</a><a href="#automatic">Automatic backups</a><a href="#restore">Restore</a><a href="#devices">Devices</a><a href="#editor">Screenshot editor</a><a href="#edit">PDF drafts</a><a href="#record">Recording</a></nav>
+<h2 id="bug-replay">How do I save the last 30 seconds of a bug?</h2>
+<p>Open the page, click FullSnap Pro and choose <strong>Bug replay &amp; step guide → Start bug replay</strong>. Chrome shows a notice that FullSnap is debugging the tab. Use the page as normal. When the bug appears, choose <strong>Save last 30 s</strong> in the popup, or set a key for <em>Save the last 30 seconds as a bug replay</em> at <code>chrome://extensions/shortcuts</code>.</p>
+<p>The replay page shows the video, the steps, failed network calls and console errors. Write what went wrong in the box under the video. It starts with the steps plus Expected and Actual lines. Then save it to Drive, make a share link or send a ticket. Passwords, tokens and similar fields are masked, and typed values are not recorded. Choose <strong>Stop replay</strong> to end it without saving. <a href="privacy.html#replay">What a replay keeps</a>.</p>
+<h2 id="step-guide">How do I turn my clicks into a step guide?</h2>
+<p>Choose <strong>Record step guide</strong>, then click through the task on the page. Each click becomes a numbered screenshot. Choose <strong>Finish guide</strong> to review the steps, edit each caption and choose <strong>Download PDF</strong> or <strong>Save to Drive</strong>. Choose <strong>Cancel guide</strong> to discard them. Saved guides appear in Dashboard and history.</p>
+<h2 id="steps">How are Steps to reproduce filled in?</h2>
+<p>Save a Bug replay or record a step guide on the page, then capture a screenshot there. Steps to reproduce fills in by itself when you open the QA panel. To use a different one, choose <strong>Load steps</strong> and pick any saved Bug replay or step guide. You can also type the steps yourself. Jira and GitHub tickets get the full report, including Expected and Actual.</p>
+<p>Turn on <strong>Include Inspector results</strong> to add page links, the colour palette, QR results and AI findings to the ticket. It starts off. With an AI connected, <strong>Write with AI</strong> drafts the title and description from your notes and the marks you drew.</p>
+<h2 id="visual-check">How do I check a page for visual changes?</h2>
+<p>Pick the device sizes in the popup and choose <strong>Save as baseline</strong>. After the page changes, choose <strong>Visual check</strong> with the same sizes. FullSnap opens a page that marks what changed. Baselines stay on this device.</p>
 <h2 id="dashboard">Open your capture dashboard</h2>
 <p>Open FullSnap Pro from Chrome’s toolbar. Click the <strong>FullSnap Pro logo or name</strong> at the top left, or choose the <strong>Dashboard and history</strong> icon. Switch between <strong>Images</strong> and <strong>Videos</strong> to see saved items and their counts.</p>
 <p>The same logo shortcut works in the side panel, screenshot editor, PDF review and recorder. If the dashboard is already open, FullSnap Pro brings its tab and window forward. It also reuses Review PDF, workspace settings and the same saved image or video. New captures open separately so you can finish each edit.</p>
@@ -107,7 +118,10 @@
 <li>Choose <strong>Save to my Drive</strong>, enter a backup name and choose <strong>Save backup</strong>. Keep this tab open until the upload finishes. FullSnap adds the local date and time to the ZIP name. Choose <strong>Open FullSnap Pro folder</strong> to find it in <strong>My Drive / FullSnap Pro</strong>.</li>
 </ol>
 <p><strong>Prefer a local copy?</strong> Choose <strong>Download backup ZIP</strong> without signing in. You can use <strong>Open Drive</strong> to upload the ZIP yourself. Keep it intact for restore. Each manual ZIP can hold up to 256 MiB. Split larger collections by project or selection, or use automatic backup.</p>
-<p><strong>Need a single file?</strong> Choose <strong>Save to Drive</strong> in the screenshot editor, PDF review or video preview. You can open these files directly in Drive. Recordings are saved separately and are never included in backup ZIPs.</p>
+<p><strong>Need a single file?</strong> Choose <strong>Save to Drive</strong> in the screenshot editor, PDF review, Bug replay or video preview. You can open these files directly in Drive. Recordings are never included in backup ZIPs. Automatic backup uploads them only if you turn on <strong>Also back up screen recordings, clips and GIFs</strong>.</p>
+<p id="switch-account"><strong>Using more than one Google account?</strong> Choose <strong>Switch account</strong> in the Google Drive panel. Google shows its account list, where you can pick another account or sign in to one. Each account has its own FullSnap Pro folder and backups, and automatic backup starts off for it. Switch again to go back.</p>
+<h2 id="share-link">How do I share a screenshot or video with a link?</h2>
+<p>Connect Google Drive first. After you save a screenshot, replay or recording to Drive, its button becomes <strong>Share link</strong>. Choose <strong>Private</strong> (the default) and enter up to 20 email addresses, or <strong>Public</strong> so anyone with the link can view it. Copy the link to send it. The dashboard lists your shared links, where you can add or remove people or switch between Private and Public. <a href="privacy.html#share-links">How share links work</a>.</p>
 <h2 id="automatic">How do automatic backups work?</h2>
 <p>FullSnap keeps one <strong>My Drive / FullSnap Pro / Automatic Backup</strong> folder. It saves individual PNGs, so adding a sixth screenshot leaves the first five untouched. The folder can grow beyond 256 MiB as long as you have space in Drive.</p>
 <ol>
@@ -126,7 +140,7 @@
 <p>For a manual or earlier automatic backup, select its ZIP in Drive or choose <strong>Open backup ZIP</strong> for a local file. FullSnap reads the whole ZIP before you select what to restore. Check the preferences option only if you want to replace your current settings.</p>
 <h2 id="drive-help">What if Drive won’t connect?</h2>
 <ul>
-<li><strong>Missing sign-in button?</strong> Check that you have the Drive-enabled 0.4.10 release. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
+<li><strong>Missing sign-in button?</strong> Check that you have FullSnap Pro 0.5.3 or later from the Chrome Web Store. Older or unconfigured builds still support local ZIPs. Unpacked installations need the extension ID registered for Google sign-in.</li>
 <li><strong>Wrong account?</strong> Choose <strong>Disconnect</strong>, switch to the correct Chrome profile and reconnect. FullSnap stops a transfer if the connected account no longer matches.</li>
 <li><strong>Access denied or upload failed?</strong> Check Chrome permissions and available Drive space. If Google says the app is in testing, only approved test accounts can connect. You can still download a ZIP.</li>
 </ul>
@@ -161,15 +175,20 @@
 <p>Play a recording in the dashboard or choose <strong>Open</strong> to trim a copy, export a silent GIF of up to 30 seconds or save the original to Drive. Choose <strong>Download</strong> for the original or <strong>Delete</strong> to remove the browser copy. Clear images leaves recordings in place. Earlier files downloaded outside Chrome do not appear automatically.</p>
 <p>Choose WebM if MP4 is unavailable. The separate recorder is under More tools &amp; appearance. Keep a separate copy of important videos, since clearing extension data or uninstalling can remove them. <a href="privacy.html#videos">Read about recording storage</a>.</p>
 <h2 id="jira">How do I connect Jira Cloud?</h2>
-<p>In the editor, choose <strong>Send to Jira</strong>, paste a Jira Cloud site or issue link and choose <strong>Connect Jira</strong>. Allow access to that site. If needed, sign in on Jira using your usual account or company SSO. Keep the Jira tab open in the same Chrome window and reconnect from the editor.</p>
+<p>In the editor, choose <strong>Send to Jira</strong>. The ticket opens as its own page, and <strong>Back to screenshot</strong> returns to the editor. Paste a Jira Cloud site or issue link and choose <strong>Connect Jira</strong>, then allow access to that site. FullSnap uses a Jira tab for that site in any Chrome window, or opens one in the background. If it says <strong>Sign-in needed</strong>, sign in on Jira with your usual account or company SSO and choose Connect Jira again. After that, FullSnap remembers the site and goes straight to the form.</p>
+<p>To disconnect, open <strong>Settings → Jira and GitHub</strong>. Your Jira tab stays signed in.</p>
 <p>Check the site and account. Choose <strong>Create ticket</strong> or <strong>Existing issue</strong>, review the image and confirm. If your organization restricts access, use <strong>Copy &amp; open Jira</strong> and paste the screenshot yourself.</p>
-<h2>How do I share safely?</h2><p>Redact private data and check notes and URLs separately. GitHub API uploads commit an image to a branch. To avoid a commit, use GitHub issue draft. If Jira created an issue but its attachment failed, retry using the existing issue key.</p>
+<h2 id="github">How do I connect GitHub?</h2>
+<p>Choose <strong>Send to GitHub → Connect GitHub</strong>. FullSnap shows a short code and copies it. Open GitHub, enter the code and approve FullSnap Pro. Then pick the repository and create an issue or comment on an existing one. An attached screenshot is committed to the <strong>Screenshot branch</strong> (fullsnap-attachments by default), which stays in Git history. To disconnect, open <strong>Settings → Jira and GitHub</strong>.</p>
+<h2 id="clean-copy">How do I keep a copy without my marks?</h2>
+<p>In the editor, choose <strong>Save clean copy</strong>. FullSnap saves a new image of the same screenshot without circles, arrows or text, in the project you pick. Your marked image stays as it is.</p>
+<h2>How do I share safely?</h2><p>Redact private data and check notes and URLs separately. GitHub uploads commit an image to a branch. To avoid a commit, use the GitHub issue draft. If Jira created an issue but its attachment failed, retry using the existing issue key.</p>
 <h2>Contact TigerDev Studio</h2><p>Use the developer contact on the FullSnap Pro Chrome Web Store listing. Include Chrome and extension versions, operating system, steps and expected result. Remove private URLs, tokens, personal information and customer data.</p>
 
 </main>
 <footer>
   <div class="bar"><span>FullSnap Pro by TigerDev Studio</span>
-    <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="support.html">Support</a></nav>
+    <nav aria-label="Footer"><a href="./">Home</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms</a><a href="support.html">Support</a></nav>
   </div>
 </footer>
 </body>
