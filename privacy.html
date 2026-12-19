@@ -12,13 +12,13 @@
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/privacy.html">
   <link rel="icon" href="icon.png">
   <link rel="stylesheet" href="site.css?v=0.5.3-ui">
-  <script src="dashboard.js?v=0.5.3" defer></script>
+  <script src="dashboard.js?v=0.5.3-home" defer></script>
   
 </head>
 <body>
 <header>
   <div class="bar">
-    <a class="brand" href="support.html#dashboard" title="Open Dashboard and history" aria-label="FullSnap Pro — Open Dashboard and history"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
+    <a class="brand" href="./" title="FullSnap Pro home" aria-label="FullSnap Pro home"><img alt="" src="icon.png" width="42" height="42">FullSnap<span>Pro</span></a>
     <nav aria-label="Main">
       <a href="./#updates">What's new</a>
       <a href="./#features">Features</a>
@@ -55,7 +55,7 @@
 <li><strong>Batch capture.</strong> When requested, FullSnap checks the selected tabs or captures several viewport sizes. It saves the resulting images and labels to local history. Scheduled screenshots were removed in version 0.4.8.</li>
 </ul>
 <h2>Browser access</h2>
-<p>When you click the FullSnap Pro logo on this website, the site can ask the installed extension to open or focus its local dashboard. The extension accepts this request from the active top-level homepage, help page or privacy page. It returns only whether the dashboard opened. The website cannot read your images, videos or workspace through this shortcut.</p>
+<p>When you click the Open Dashboard and history link on this website’s homepage, the site can ask the installed extension to open or focus its local dashboard. The extension accepts this request from the active top-level homepage, help page or privacy page. It returns only whether the dashboard opened. The website cannot read your images, videos or workspace through this shortcut.</p>
 <p>The extension uses temporary active-tab access and scripts for capture, selection, scrolling, page measurements, the movable recorder and visual effects. Full-page capture can load images from the page’s original providers. When scrolling stalls or the layout changes, FullSnap can use Chrome’s debugger interface to retry a full-page capture. Chrome may display a temporary debugging notice. The same interface supports wide images, selected tabs, responsive sizes and user-initiated network analysis. The extension requests tab-list access for a selected-tab batch. Bug replay records video in an offscreen extension page. Window + DevTools uses the optional desktop capture permission only after you choose it. A side panel presents controls, and browser alarms schedule optional automatic backups.</p>
 <h2 id="network">Network API Analysis</h2>
 <p>When you choose Start analysis, Chrome attaches its debugger to the selected tab and reloads that page once. FullSnap checks network events against your rules. The analyzer displays matching Fetch and XHR calls from the main frame, including paths, methods, status codes, timing and sizes. Detailed views can include query parameters, request and response text and selected headers. It omits cookie and authorization headers and masks common secret fields. Private data may still appear in paths and previews.</p>
