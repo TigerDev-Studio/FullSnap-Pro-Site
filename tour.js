@@ -1,22 +1,27 @@
 const preview = document.querySelector('#screen');
 const links = document.querySelectorAll('.modes a');
+const captions = document.querySelectorAll('.feature-caption');
+// Every tab swaps the screenshot. The New in 0.5 tabs also show a short caption.
 for (const link of links) {
   link.addEventListener('click', event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     for (const other of links) other.removeAttribute('aria-current');
     link.setAttribute('aria-current', 'true');
+    for (const item of captions) item.hidden = item.id !== link.dataset.caption;
     preview.alt = link.dataset.alt;
     preview.src = link.href;
   });
 }
+// The demo video has one chapter for each screenshot tab.
+const shots = [...links].filter(link => !link.dataset.caption);
 
 const dialog = document.querySelector('dialog');
 const video = dialog.querySelector('video');
 if (dialog.showModal && video.canPlayType('video/mp4')) {
   const chapter = document.querySelector('#chapter');
   const secondsPerFeature = 6;
-  links.forEach((link, i) => {
+  shots.forEach((link, i) => {
     const start = i * secondsPerFeature;
     const label = Math.floor(start / 60) + ':' + String(start % 60).padStart(2, '0');
     chapter.add(new Option(label + ' · ' + link.textContent.trim(), String(start)));
@@ -29,7 +34,7 @@ if (dialog.showModal && video.canPlayType('video/mp4')) {
   });
   video.addEventListener('timeupdate', () => {
     if (document.activeElement === chapter) return;
-    chapter.selectedIndex = Math.min(links.length - 1, Math.floor(video.currentTime / secondsPerFeature));
+    chapter.selectedIndex = Math.min(shots.length - 1, Math.floor(video.currentTime / secondsPerFeature));
   });
   document.querySelector('.demo').addEventListener('click', event => {
     event.preventDefault();

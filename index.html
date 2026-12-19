@@ -12,9 +12,9 @@
   <meta property="og:url" content="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="canonical" href="https://tigerdev-studio.github.io/FullSnap-Pro-Site/">
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="site.css?v=0.5.3-ui">
+  <link rel="stylesheet" href="site.css?v=0.5.3-tabs">
   <script src="dashboard.js?v=0.5.3-home" defer></script>
-  <script src="tour.js?v=0.4.10-all12" defer></script>
+  <script src="tour.js?v=0.5.3-tabs" defer></script>
 </head>
 <body>
 <header>
@@ -62,9 +62,23 @@
       <a href="assets/06-ai.webp?v=0.4.10" data-alt="Settings with ChatGPT selected and an option to set up or run the CLI."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 4 2 7 7 2-7 2-2 7-2-7-7-2 7-2zM19 2v6m-3-3h6"/></svg>AI setup</a>
       <a href="assets/06-backup.webp" data-alt="Google Drive backup options with two screenshots selected, the PDF draft included and a Connect Google Drive button."><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18H6a4.5 4.5 0 0 1-.4-9 6.5 6.5 0 0 1 12.7 1A4 4 0 0 1 18 18h-1M12 21V10m-4 4 4-4 4 4"/></svg>Drive</a>
     </nav>
+    <nav aria-label="Preview the QA tools" class="modes new-modes"><span class="modes-label">New in 0.5</span>
+      <a href="assets/new-bug-replay.webp?v=0.5.3" data-alt="A saved Bug replay of a demo booking page: the last 30 seconds of video, the steps, a failed call and a console error, with Send to Jira." data-caption="cap-replay"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 8v4l3 2 M3 12a9 9 0 1 0 3-6.7L3 8 M3 3v5h5"/></svg>Bug replay</a>
+      <a href="assets/new-step-guide.webp?v=0.5.3" data-alt="A step guide with three numbered steps from clicks on a demo booking page, with Download PDF and Save to Drive." data-caption="cap-guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11 M9 12h11 M9 18h11 M4 5l1 1 2-2 M4 11l1 1 2-2 M4 17l1 1 2-2"/></svg>Step guide</a>
+      <a href="assets/new-jira.webp?v=0.5.3" data-alt="Send to Jira as a page: project, issue type, title, a Markdown description with steps, expected and actual results, status, priority and assignee." data-caption="cap-jira"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4Z M8 9h8 M8 12h5"/></svg>Jira</a>
+      <a href="assets/new-github.webp?v=0.5.3" data-alt="Send to GitHub as a page: repository, issue title, a Markdown description with steps, expected and actual results, and the connected account." data-caption="cap-github"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v12H8l-4 4Z M8 9h8 M8 12h5"/></svg>GitHub</a>
+      <a href="assets/new-visual-check.webp?v=0.5.3" data-alt="Visual check compares a demo page with its baseline and marks the changed card in red." data-caption="cap-visual"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12Z M12 9a3 3 0 1 0 0 6 3 3 0 0 0 0-6Z"/></svg>Visual check</a>
+      <a href="assets/new-devices.webp?v=0.5.3" data-alt="The Devices list with phone presets, sizes and Add custom device." data-caption="cap-devices"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h12v10H3z M6 19h6 M9 15v4 M17 8h4v11h-4z"/></svg>Devices</a>
+    </nav>
     <div class="preview" aria-live="polite">
       <img id="screen" src="assets/editor.webp?v=0.4.10" alt="A yellow arrow points to Explore the route. The screenshot editor shows Cancel and Save changes." width="1280" height="800" fetchpriority="high">
     </div>
+    <div class="feature-caption" id="cap-replay" hidden><p class="fp-kicker">New in 0.5.0 · clearer window in 0.5.2</p><h3>Bug replay</h3><p>Start a replay and keep working. When the bug shows up, save the last 30 seconds of the tab with what led to it.</p><ul><li>Video of the last 30 seconds, saved only when you choose</li><li>Failed network calls, console errors and click steps</li><li>Passwords, tokens and similar fields are masked</li><li>Prefilled report with Expected and Actual, ready for Jira or GitHub</li></ul><a href="support.html#bug-replay">How Bug replay works <span aria-hidden="true">→</span></a></div>
+    <div class="feature-caption" id="cap-guide" hidden><p class="fp-kicker">New in 0.5.0</p><h3>Step guide</h3><p>Click through a task once and FullSnap turns every click into a numbered screenshot.</p><ul><li>Each click becomes a step with its click spot marked</li><li>Edit each caption, then download a PDF or save it to Drive</li><li>Typed values are never recorded</li><li>Load the steps into any bug report</li></ul><a href="support.html#step-guide">How to make a step guide <span aria-hidden="true">→</span></a></div>
+    <div class="feature-caption" id="cap-jira" hidden><p class="fp-kicker">Full-page ticket in 0.5.1 · Jira in any Chrome window in 0.5.3</p><h3>Send to Jira</h3><p>Send the edited screenshot and a full bug report to Jira Cloud from your signed-in Jira tab.</p><ul><li>Project, issue type, status, priority and assignee</li><li>Steps to reproduce from a Bug replay or step guide, or choose Load steps</li><li>Markdown description with Expected and Actual results</li><li>Disconnect from Settings</li></ul><a href="support.html#jira">Connect Jira <span aria-hidden="true">→</span></a></div>
+    <div class="feature-caption" id="cap-github" hidden><p class="fp-kicker">Full-page ticket in 0.5.1 · one-time code sign-in in 0.5.2</p><h3>Send to GitHub</h3><p>Create an issue or comment on one, with the edited screenshot and the same full report.</p><ul><li>Connect GitHub with a one-time code on github.com</li><li>Pick the repository, assignee, type and label</li><li>The screenshot is committed to a branch you choose</li><li>Disconnect from Settings</li></ul><a href="support.html#github">Connect GitHub <span aria-hidden="true">→</span></a></div>
+    <div class="feature-caption" id="cap-visual" hidden><p class="fp-kicker">New in 0.5.0</p><h3>Visual check</h3><p>Save a page as a baseline, then check it again after a change to see what moved.</p><ul><li>Baselines at the device sizes you choose</li><li>A result page that marks what changed</li><li>Baselines stay on your device</li></ul><a href="support.html#visual-check">How to run a visual check <span aria-hidden="true">→</span></a></div>
+    <div class="feature-caption" id="cap-devices" hidden><p class="fp-kicker">Responsive &amp; batch</p><h3>Devices</h3><p>Capture one page at several screen sizes in one go.</p><ul><li>Search device presets or add your own width and height</li><li>Viewport, full page or a selected area</li><li>Save the whole batch to Dashboard and history</li></ul><a href="support.html#devices">Capture device sizes <span aria-hidden="true">→</span></a></div>
   </div>
 </section>
 <section id="updates" aria-labelledby="update-title">

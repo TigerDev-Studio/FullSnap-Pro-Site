@@ -230,3 +230,23 @@ dialog form button { flex: none; }
 #releases { padding-bottom: 10px; }
 #releases h3 { display:flex; align-items:baseline; flex-wrap:wrap; gap:4px 12px; }
 #releases .date { font-size:14px; font-weight:500; letter-spacing:0; color:var(--muted); }
+
+/* New in 0.5: tabs with real screenshots and a short caption */
+.new-modes { align-items: center; margin-top: -14px; }
+.modes-label { padding: 0 10px 0 8px; color: var(--purple); font-size: 12px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.feature-caption { width: min(1060px, 91%); margin: 22px auto 0; padding: 22px 26px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); column-gap: 34px; align-items: start; text-align: left; background: white; border: 1px solid var(--line); border-radius: 18px; box-shadow: 0 10px 30px -18px #24195d40; }
+.feature-caption[hidden] { display: none; }
+.feature-caption .fp-kicker { grid-column: 1 / -1; margin: 0 0 6px; color: var(--purple); font-size: 13px; font-weight: 650; }
+.feature-caption h3 { margin: 0 0 6px; font-size: 24px; }
+.feature-caption > p:not(.fp-kicker) { grid-column: 1; margin: 0; color: #50536a; font-size: 16px; line-height: 1.5; }
+.feature-caption h3 { grid-column: 1; }
+.feature-caption ul { grid-column: 2; grid-row: 2 / span 3; margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; }
+.feature-caption li { position: relative; padding-left: 26px; font-size: 15px; line-height: 1.4; }
+.feature-caption li::before { content: "✓"; position: absolute; left: 0; top: 1px; width: 18px; height: 18px; border-radius: 50%; background: #ece7ff; color: var(--purple); font-size: 11px; font-weight: 800; display: grid; place-items: center; }
+.feature-caption a { grid-column: 1; margin-top: 12px; color: var(--purple); font-weight: 650; }
+@media (max-width: 900px) {
+  .new-modes { margin-top: -6px; flex-wrap: wrap; }
+  .modes-label { width: 100%; padding: 4px 0 6px; text-align: center; }
+  .feature-caption { grid-template-columns: 1fr; padding: 18px; }
+  .feature-caption ul { grid-column: 1; grid-row: auto; margin-top: 12px; }
+}
